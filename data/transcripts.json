@@ -8936,5 +8936,409 @@
   "transcript": "",
   "segments": [],
   "transcribed_at": "2026-11-29T18:27:16.116171+00:00"
+ },
+ "DgVQuZyO4Ep": {
+  "url": "https://www.instagram.com/p/DgVQuZyO4Ep/",
+  "owner": "ai.zygis",
+  "group": "Face + screen explainers",
+  "views": 21389,
+  "score": 7.17,
+  "duration": 61,
+  "hook_spoken": "These are the 25 best Claude Code plugins on GitHub right now that make your Claude",
+  "hook_onscreen": "eee / Claude Code / @ /pLugin Discover / 23 plugins / \u00a9 code-review / eet / \u00a9 feature-dev / teeta / \u00a9 pr-review-toolkit / neta) / \u00a9 commit-commands / Cn) / \u00a9 security-guidance / Gea / Claude power / uci. / claude-plugins / GitHub / Geaia\u00ae / -~ THESE ARE THE 25 ik / \u2014_\u2014- / _ 9 / , i",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "eee / Claude Code / @ /pLugin Discover / 23 plugins / \u00a9 code-review / eet / \u00a9 feature-dev / teeta / \u00a9 pr-review-toolkit / neta) / \u00a9 commit-commands / Cn) / \u00a9 security-guidance / Gea / Claude power / uci. / claude-plugins / GitHub / Geaia\u00ae / -~ THESE ARE THE 25 ik / \u2014_\u2014- / _ 9 / , i"
+   },
+   {
+    "t": 1.0,
+    "text": "eee / Claude Code / @ /pLugin Discover / | \u00a9 ponytail / ep | / \u00a9 unsLop / \u00a9 elephant-goldfish-model insta) / \u00a9 agent-reach / weal / \u00a9 claude-code-setup / ae) / Claude power / Ast / nantan / Anian / EI > \u00a9 / claude-plugins / GitHub / MB THESE ARE THE 25 i / Pao / _\u2014\u2014 / } cs / r, =. / \u201c4\u201d"
+   },
+   {
+    "t": 2.0,
+    "text": "eee / Claude Code / @ /pLugin Discover / @ ponytail / v installed / @ unslop / v installed / \u00a9 elephant-goldfish-model a / \u00a9 agent-reach / = \u00a5 / \u00a9 claude-code-setup / Claude power / Ast / Rantan / aAntan / > \u00a9 / claude-plugins / GitHub / _ ME beEST CLAUDE CODE \u2014 / \u201cif / > \\ / A => / _\u2014_ / <x \u2014 / fen / iis"
+   },
+   {
+    "t": 3.5,
+    "text": "eee / Claude Code / \u2122 /pLugin Discover / (25 plugins ) / v installed / @ unsLop / @ elephant-goldfish-model - installed / v installed / @ agent-reach / \u201cak / @ claude-code-setup / v installed / Claude power / \u00a9 frontend-design / one) / (see) / cClaude-plugins / GitHub / PLUGINS ON GITHUB RIGHT ~\u2014 / A ~Y / nin"
+   }
+  ],
+  "transcript": "These are the 25 best Claude Code plugins on GitHub right now that make your Claude 10 times better, and they're all completely free. The first is Ponytail, which optimizes your Claude Code's output, cutting down on usage by over 50% without losing any accuracy at all. The second is Unslop, which turns your ugly vibe-coded apps into something that looks like real designers made it. The third is Google's Elephant Goldfish model, which stops your AI from writing buggy, sloppy code by stress-testing your specs before building. The fourth is Agent Reach, which lets you scrape anything off the internet, even gated platforms like LinkedIn, Instagram, X, and Reddit, without paying a cent. And finally, there's Claude Code Setup, which is an official anthropic plugin that scans your entire codebase and recommends the best hooks, skills, subagents, and MCP servers that fit your project. And it removes all the rest of the useless stuff. There are 20 more that I couldn't fit in here, so if you guys want the full list, comment Claude down below and I'll send it to you.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 5.28,
+    "text": "These are the 25 best Claude Code plugins on GitHub right now that make your Claude"
+   },
+   {
+    "start": 5.28,
+    "end": 8.24,
+    "text": "10 times better, and they're all completely free."
+   },
+   {
+    "start": 8.24,
+    "end": 12.8,
+    "text": "The first is Ponytail, which optimizes your Claude Code's output, cutting down on usage"
+   },
+   {
+    "start": 12.8,
+    "end": 16.5,
+    "text": "by over 50% without losing any accuracy at all."
+   },
+   {
+    "start": 16.5,
+    "end": 21.12,
+    "text": "The second is Unslop, which turns your ugly vibe-coded apps into something that looks"
+   },
+   {
+    "start": 21.12,
+    "end": 23.04,
+    "text": "like real designers made it."
+   },
+   {
+    "start": 23.04,
+    "end": 26.94,
+    "text": "The third is Google's Elephant Goldfish model, which stops your AI from writing"
+   },
+   {
+    "start": 26.94,
+    "end": 30.9,
+    "text": "buggy, sloppy code by stress-testing your specs before building."
+   },
+   {
+    "start": 30.9,
+    "end": 35.26,
+    "text": "The fourth is Agent Reach, which lets you scrape anything off the internet, even gated"
+   },
+   {
+    "start": 35.26,
+    "end": 40.74,
+    "text": "platforms like LinkedIn, Instagram, X, and Reddit, without paying a cent."
+   },
+   {
+    "start": 40.74,
+    "end": 45.18,
+    "text": "And finally, there's Claude Code Setup, which is an official anthropic plugin that"
+   },
+   {
+    "start": 45.18,
+    "end": 50.54,
+    "text": "scans your entire codebase and recommends the best hooks, skills, subagents, and MCP"
+   },
+   {
+    "start": 50.54,
+    "end": 52.66,
+    "text": "servers that fit your project."
+   },
+   {
+    "start": 52.66,
+    "end": 55.22,
+    "text": "And it removes all the rest of the useless stuff."
+   },
+   {
+    "start": 55.22,
+    "end": 59.18,
+    "text": "There are 20 more that I couldn't fit in here, so if you guys want the full list,"
+   },
+   {
+    "start": 59.18,
+    "end": 61.18,
+    "text": "comment Claude down below and I'll send it to you."
+   }
+  ],
+  "transcribed_at": "2026-11-30T23:03:50.253707+00:00"
+ },
+ "DgXiunbx6a2": {
+  "url": "https://www.instagram.com/p/DgXiunbx6a2/",
+  "owner": "itsmariahbrunner",
+  "group": "Face + screen explainers",
+  "views": 57766,
+  "score": 3.66,
+  "duration": 66,
+  "hook_spoken": "We've officially entered the B2A economy and your next customer might not be a person.",
+  "hook_onscreen": "Your next custo / isn\u2019t / il) / im | / ~ ; / BAMEO aye / Officially",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Your next custo / isn\u2019t / il) / im | / ~ ; / BAMEO aye / Officially"
+   },
+   {
+    "t": 1.0,
+    "text": "Your next custo / isn\u2019t hu / S Ff / Welcome to the B2A Economy / ae | / entered"
+   },
+   {
+    "t": 2.0,
+    "text": "Your next custo / isn\u2019t h / | | / Welcome to the B2A Economy / he B2A"
+   },
+   {
+    "t": 3.5,
+    "text": "Your next custo\u2019 / i | / \\\\ | / \\ ee / BAMEO Aye / might n / G4y"
+   }
+  ],
+  "transcript": "We've officially entered the B2A economy and your next customer might not be a person. It'll be someone else's AI agent. So we all know B2B and B2C. Well now there's B2A which is business to agent. AI agents are starting to decide which products we use and where our money goes. And the numbers here are pretty wild. Salesforce says that AI agents influenced 20% of all night holiday shopping last year. And this year it's going to be much higher. And Adobe found that shoppers that are sent by AI convert 90% better. Most websites were obviously built for humans and are not optimized for agents. So here are four ways to get your website ready. Number one, test it. Ask an agent to buy something from your own website and see where it gets stuck. Two, check that you're not blocking any agent. CloudFlare now blocks them by default on a lot of websites and you might not even know it. Number three, put your prices and your stock in plain text on your page. And turn on guest checkout. Agents give up at logins or capschas. Number four, claim your own business in chatjbt. This launched last week and you can add your entire product list. The websites that are the easiest to buy from are going to win in 2027. If you comment economy, I will send you my free guide on making sure your entire website is fully ready.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.8,
+    "text": "We've officially entered the B2A economy and your next customer might not be a person."
+   },
+   {
+    "start": 4.8,
+    "end": 11.12,
+    "text": "It'll be someone else's AI agent. So we all know B2B and B2C. Well now there's B2A which is business"
+   },
+   {
+    "start": 11.12,
+    "end": 15.68,
+    "text": "to agent. AI agents are starting to decide which products we use and where our money goes."
+   },
+   {
+    "start": 15.68,
+    "end": 20.8,
+    "text": "And the numbers here are pretty wild. Salesforce says that AI agents influenced 20% of all night"
+   },
+   {
+    "start": 20.8,
+    "end": 24.88,
+    "text": "holiday shopping last year. And this year it's going to be much higher. And Adobe found that"
+   },
+   {
+    "start": 24.88,
+    "end": 30.24,
+    "text": "shoppers that are sent by AI convert 90% better. Most websites were obviously built for humans and"
+   },
+   {
+    "start": 30.24,
+    "end": 35.04,
+    "text": "are not optimized for agents. So here are four ways to get your website ready. Number one, test it."
+   },
+   {
+    "start": 35.04,
+    "end": 39.6,
+    "text": "Ask an agent to buy something from your own website and see where it gets stuck. Two, check that you're"
+   },
+   {
+    "start": 39.6,
+    "end": 44.0,
+    "text": "not blocking any agent. CloudFlare now blocks them by default on a lot of websites and you might not"
+   },
+   {
+    "start": 44.0,
+    "end": 49.36,
+    "text": "even know it. Number three, put your prices and your stock in plain text on your page. And turn on"
+   },
+   {
+    "start": 49.36,
+    "end": 54.32,
+    "text": "guest checkout. Agents give up at logins or capschas. Number four, claim your own business in"
+   },
+   {
+    "start": 54.32,
+    "end": 58.56,
+    "text": "chatjbt. This launched last week and you can add your entire product list. The websites that are"
+   },
+   {
+    "start": 58.56,
+    "end": 63.52,
+    "text": "the easiest to buy from are going to win in 2027. If you comment economy, I will send you my free"
+   },
+   {
+    "start": 63.52,
+    "end": 66.4,
+    "text": "guide on making sure your entire website is fully ready."
+   }
+  ],
+  "transcribed_at": "2026-11-30T23:03:50.253707+00:00"
+ },
+ "DgTSVjvxaMx": {
+  "url": "https://www.instagram.com/p/DgTSVjvxaMx/",
+  "owner": "itsmariahbrunner",
+  "group": "Face + screen explainers",
+  "views": 43675,
+  "score": 2.81,
+  "duration": 48,
+  "hook_spoken": "",
+  "hook_onscreen": "\u00bb Want Mark Cuban's \u20144 / <a business advice for free? / wee / w,; / 're / aski / HDS",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "\u00bb Want Mark Cuban's \u20144 / <a business advice for free? / wee / w,; / 're / aski / HDS"
+   },
+   {
+    "t": 1.0,
+    "text": "Want Mark Cuban's 4 aS / \u2014_ business advice for free? / | Ui / 1.) / aly\u2019 Uf / mi i / =... / ChatGP I orC Ps. / Hf, / i vi, / hi)"
+   },
+   {
+    "t": 2.0,
+    "text": "\\ > / Want Mark Cuban' sWA / \u2014\u2014_ business advice for free? / vy, ~ / \\WS, / i \\ / At / / \\\\ae / 44 i"
+   },
+   {
+    "t": 3.5,
+    "text": "Want Mark Cuban' sWA / <= business advice for free? / y / / \\\\4 / 1} ' / /pP / same / ers / y) |"
+   }
+  ],
+  "transcript": "",
+  "segments": [],
+  "transcribed_at": "2026-11-30T23:03:50.253707+00:00"
+ },
+ "DgVLHffPwPU": {
+  "url": "https://www.instagram.com/p/DgVLHffPwPU/",
+  "owner": "nick_saraev",
+  "group": "Big AI educators",
+  "views": 176970,
+  "score": 2.48,
+  "duration": 32,
+  "hook_spoken": "Stanford just dropped its entire course on building AI agents and it's completely free to watch.",
+  "hook_onscreen": "Stanford's Al agents course / W 1 4) oo / (S) What Are Al Agents? Agentic Systems Explained | Stanford / ess292 Lecture 1 with Diy\u2019 / Stanford",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Stanford's Al agents course / W 1 4) oo / (S) What Are Al Agents? Agentic Systems Explained | Stanford / ess292 Lecture 1 with Diy\u2019 / Stanford"
+   },
+   {
+    "t": 1.0,
+    "text": "Stanford's Al agents course / TE >t 4) 0:01 1:09:36 / (3) What Are Al Agents? Agentic Systems Explained | Stanford / its / ils"
+   },
+   {
+    "t": 2.0,
+    "text": "Stanford's Al agents course / Welcome to CS329Z: Engineering Al Agents / Instructors / 6 Oe / bl) 0:02/ 1:09:36 / i:<) / Ss) What Are Al Agents? Agentic Systems Explained | Stanford / CS329Z Lecture 1 with Diyi Yang / Stanford Online / 519K views / ago / on building / oat"
+   },
+   {
+    "t": 3.5,
+    "text": "<_ - / it's CO / sletely / ~~."
+   }
+  ],
+  "transcript": "Stanford just dropped its entire course on building AI agents and it's completely free to watch. This is engineering AI agents and 10 of its lectures are already out. First it starts with the basics from what an AI agent is to how it pulls answers from your own files and takes action to complete tasks with tools and MCPs. Next it'll dive into agent frameworks, design patterns and how agent memory actually works. And it'll end with multi-agent systems, optimization and a guest lecture from the co-creators of Terminal Bench which is literally the benchmark that tests how well AI agents handle real-world tasks in production. So if you guys want the full list, just comment stanford down below and I'll send you the link directly.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.44,
+    "text": "Stanford just dropped its entire course on building AI agents and it's completely free to watch."
+   },
+   {
+    "start": 4.44,
+    "end": 7.56,
+    "text": "This is engineering AI agents and 10 of its lectures are already out."
+   },
+   {
+    "start": 7.56,
+    "end": 11.6,
+    "text": "First it starts with the basics from what an AI agent is to how it pulls answers from your own files"
+   },
+   {
+    "start": 11.6,
+    "end": 14.32,
+    "text": "and takes action to complete tasks with tools and MCPs."
+   },
+   {
+    "start": 14.32,
+    "end": 18.76,
+    "text": "Next it'll dive into agent frameworks, design patterns and how agent memory actually works."
+   },
+   {
+    "start": 18.76,
+    "end": 24.0,
+    "text": "And it'll end with multi-agent systems, optimization and a guest lecture from the co-creators of Terminal Bench"
+   },
+   {
+    "start": 24.0,
+    "end": 28.12,
+    "text": "which is literally the benchmark that tests how well AI agents handle real-world tasks in production."
+   },
+   {
+    "start": 28.12,
+    "end": 31.84,
+    "text": "So if you guys want the full list, just comment stanford down below and I'll send you the link directly."
+   }
+  ],
+  "transcribed_at": "2026-11-30T23:03:50.253707+00:00"
+ },
+ "DgQ-gxySwnm": {
+  "url": "https://www.instagram.com/p/DgQ-gxySwnm/",
+  "owner": "aiboostlab",
+  "group": "Animated explainers",
+  "views": 867,
+  "score": 2.22,
+  "duration": 27,
+  "hook_spoken": "These three Claude Code skills will make your projects look like a real designer made them.",
+  "hook_onscreen": "3 FREE SKILLS / QD cmoern ow / 1 Omron / tt me / Welcome bi / sea pe om / @ unslop / Makes vibe-coded apps look designed / eee / \u00ae& 18.5K / SKILL.md / wren ermee / 5 6 / \u00ae logo-design / Logo ideas + a full brand kit / - & a",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "3 FREE SKILLS / QD cmoern ow / 1 Omron / tt me / Welcome bi / sea pe om / @ unslop / Makes vibe-coded apps look designed / eee / \u00ae& 18.5K / SKILL.md / wren ermee / 5 6 / \u00ae logo-design / Logo ideas + a full brand kit / - & a"
+   },
+   {
+    "t": 1.0,
+    "text": "3 FREE SKILLS / \u00a9 mee / October |! Fl unslop / % ome / $48,210 / Makes vibe-coded apps look designed / %& 18.5K / SKILL.md / $124,86C ac / \u2014\u2014\u2014 / Sse0.\"a / \u00ae logo-design / RBeoeea / = = / Logo ideas + a full brand kit / w& 7.7K / SKILL. md / 8:086 / @ pixelfx / 244 pixel art effects / \u00ae& 8.2K / SKILL.md"
+   },
+   {
+    "t": 2.0,
+    "text": "Designer-made / eee / \u00ab Ember / 88 Overview / Search / = K / October 2026 / Paid this month / Overview / $48,210 / +12% / 402\u2019 / Inbox / Projects / Revenue / Customers / Invoices / $124,860 / 4.2% / W Reports: / = PLANS / \u2122 Enterprise / Business / + Pro / > AT"
+   },
+   {
+    "t": 3.5,
+    "text": "Designer-made / eee / \u00ab9 Ember / Overview / x K / Search / October 2026 / Paid this month / Overview / $48,210 / ae2h / +12% / Inbox / Projects / Revenue / Customers / Invoices / $124,860 / 4.2% / Reports / Enterprise / Business / Pro / Starter / EEE"
+   }
+  ],
+  "transcript": "These three Claude Code skills will make your projects look like a real designer made them. The first one is called Enslope with almost 20,000 stars. It finds what makes your app look white-coded and fixes it. The next one is called Logo Design with almost 8K stars. It comes up with logo ideas for your app, checks them against over 1,000 real logos, and hands you the full brand kit. And the last one is the best. It's called Pixel FX. It has over 240 pixel artifacts like fire, lightning, and explosions. And Claude can make new ones if you need them. Comment with design, and I'll send you all the links.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.6,
+    "text": "These three Claude Code skills will make your projects look like a real designer made them."
+   },
+   {
+    "start": 3.6,
+    "end": 6.44,
+    "text": "The first one is called Enslope with almost 20,000 stars."
+   },
+   {
+    "start": 6.44,
+    "end": 8.72,
+    "text": "It finds what makes your app look white-coded and fixes it."
+   },
+   {
+    "start": 8.72,
+    "end": 11.44,
+    "text": "The next one is called Logo Design with almost 8K stars."
+   },
+   {
+    "start": 11.44,
+    "end": 15.6,
+    "text": "It comes up with logo ideas for your app, checks them against over 1,000 real logos,"
+   },
+   {
+    "start": 15.6,
+    "end": 16.88,
+    "text": "and hands you the full brand kit."
+   },
+   {
+    "start": 16.88,
+    "end": 18.04,
+    "text": "And the last one is the best."
+   },
+   {
+    "start": 18.04,
+    "end": 19.2,
+    "text": "It's called Pixel FX."
+   },
+   {
+    "start": 19.2,
+    "end": 22.64,
+    "text": "It has over 240 pixel artifacts like fire, lightning, and explosions."
+   },
+   {
+    "start": 22.64,
+    "end": 24.24,
+    "text": "And Claude can make new ones if you need them."
+   },
+   {
+    "start": 24.24,
+    "end": 26.24,
+    "text": "Comment with design, and I'll send you all the links."
+   }
+  ],
+  "transcribed_at": "2026-11-30T23:03:50.253707+00:00"
  }
 }

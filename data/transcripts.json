@@ -9340,5 +9340,876 @@
    }
   ],
   "transcribed_at": "2026-11-30T23:03:50.253707+00:00"
+ },
+ "DgUIk-gha7C": {
+  "url": "https://www.instagram.com/p/DgUIk-gha7C/",
+  "owner": "jayantcreates.ai",
+  "group": "Claude content creators",
+  "views": 25818,
+  "score": 6.48,
+  "duration": 49,
+  "hook_spoken": "",
+  "hook_onscreen": "Claude at 3 a.m...",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Claude at 3 a.m..."
+   },
+   {
+    "t": 1.0,
+    "text": "Claude at 3 a.m.. / = i"
+   },
+   {
+    "t": 2.0,
+    "text": "y itis"
+   },
+   {
+    "t": 3.5,
+    "text": "Je at3.a.m..."
+   }
+  ],
+  "transcript": "What did you steal? Set up. Set up? Set up what? Set up for... 50. 50 what? Reels. Edited, captioned, and ready for you to check. Say go, and I'll schedule them all week. You what? Every day, right when your people are online. But how do you post to Instagram, TikTok, YouTube, and read the analytics? Uto, the connector you gave me. It learns from every post what works. So the next 50 get better. Then what do you need me for? To say go. Go. Comment set up, and I'll send you the set up.",
+  "segments": [
+   {
+    "start": 9.55,
+    "end": 10.75,
+    "text": "What did you steal?"
+   },
+   {
+    "start": 10.75,
+    "end": 11.63,
+    "text": "Set up."
+   },
+   {
+    "start": 11.63,
+    "end": 12.91,
+    "text": "Set up? Set up what?"
+   },
+   {
+    "start": 12.91,
+    "end": 14.51,
+    "text": "Set up for..."
+   },
+   {
+    "start": 14.51,
+    "end": 15.31,
+    "text": "50."
+   },
+   {
+    "start": 15.31,
+    "end": 16.19,
+    "text": "50 what?"
+   },
+   {
+    "start": 16.75,
+    "end": 17.47,
+    "text": "Reels."
+   },
+   {
+    "start": 17.47,
+    "end": 20.67,
+    "text": "Edited, captioned, and ready for you to check."
+   },
+   {
+    "start": 20.67,
+    "end": 22.99,
+    "text": "Say go, and I'll schedule them all week."
+   },
+   {
+    "start": 22.99,
+    "end": 23.55,
+    "text": "You what?"
+   },
+   {
+    "start": 24.11,
+    "end": 26.91,
+    "text": "Every day, right when your people are online."
+   },
+   {
+    "start": 26.91,
+    "end": 31.95,
+    "text": "But how do you post to Instagram, TikTok, YouTube, and read the analytics?"
+   },
+   {
+    "start": 31.95,
+    "end": 34.11,
+    "text": "Uto, the connector you gave me."
+   },
+   {
+    "start": 34.11,
+    "end": 36.91,
+    "text": "It learns from every post what works."
+   },
+   {
+    "start": 36.91,
+    "end": 38.91,
+    "text": "So the next 50 get better."
+   },
+   {
+    "start": 38.91,
+    "end": 41.55,
+    "text": "Then what do you need me for?"
+   },
+   {
+    "start": 41.55,
+    "end": 42.35,
+    "text": "To say go."
+   },
+   {
+    "start": 43.87,
+    "end": 44.11,
+    "text": "Go."
+   },
+   {
+    "start": 45.55,
+    "end": 49.07,
+    "text": "Comment set up, and I'll send you the set up."
+   }
+  ],
+  "transcribed_at": "2026-12-02T07:29:27.492629+00:00"
+ },
+ "DgaMuknNvy3": {
+  "url": "https://www.instagram.com/p/DgaMuknNvy3/",
+  "owner": "ultra.skills",
+  "group": "Claude content creators",
+  "views": 15280,
+  "score": 4.03,
+  "duration": 30,
+  "hook_spoken": "Someone open sourced a way to run a giant AI model on a cheap 4GB graphics card and",
+  "hook_onscreen": "70B / =i] / a | / \u2014\u2014 | / \u2014\u2014\u2014\u2014 / \u2014\u2014\u2014\u2014\u2014\u2014 / \u2014\u2014s / \u201c408",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "70B / =i] / a | / \u2014\u2014 | / \u2014\u2014\u2014\u2014 / \u2014\u2014\u2014\u2014\u2014\u2014 / \u2014\u2014s / \u201c408"
+   },
+   {
+    "t": 1.0,
+    "text": "70OB AION A / 4GB CARD / \u2014 4 GEE / [408 | / MEMORY / ee en"
+   },
+   {
+    "t": 2.0,
+    "text": "7OB AIONA / 4GB CARD / RE) / ==] / PARAMETERS | / | = / oF 3 = / AL - : MEMORY"
+   },
+   {
+    "t": 3.5,
+    "text": "70B Al ON A / 4GB CAR / graphics"
+   }
+  ],
+  "transcript": "Someone open sourced a way to run a giant AI model on a cheap 4GB graphics card and it's already past 35,000 stars. The tool is called Air LLM. A model with 70 billion parameters runs on it, no expensive GPU required. Picture the model as one huge book. Your graphics card can't hold all of it, so the tool reads a single page at a time. Even wilder, it runs Kimmy K3, the largest open model out there in under 4GB. That means huge open models on your own Windows, Linux or Mac machine. With no per message bill like Claude charges. Comment Air and I'll send you the link to test it.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.22,
+    "text": "Someone open sourced a way to run a giant AI model on a cheap 4GB graphics card and"
+   },
+   {
+    "start": 4.22,
+    "end": 6.26,
+    "text": "it's already past 35,000 stars."
+   },
+   {
+    "start": 6.26,
+    "end": 8.18,
+    "text": "The tool is called Air LLM."
+   },
+   {
+    "start": 8.18,
+    "end": 12.0,
+    "text": "A model with 70 billion parameters runs on it, no expensive GPU required."
+   },
+   {
+    "start": 12.0,
+    "end": 13.78,
+    "text": "Picture the model as one huge book."
+   },
+   {
+    "start": 13.78,
+    "end": 17.22,
+    "text": "Your graphics card can't hold all of it, so the tool reads a single page at a time."
+   },
+   {
+    "start": 17.22,
+    "end": 21.66,
+    "text": "Even wilder, it runs Kimmy K3, the largest open model out there in under 4GB."
+   },
+   {
+    "start": 21.66,
+    "end": 25.34,
+    "text": "That means huge open models on your own Windows, Linux or Mac machine."
+   },
+   {
+    "start": 25.34,
+    "end": 27.46,
+    "text": "With no per message bill like Claude charges."
+   },
+   {
+    "start": 27.46,
+    "end": 29.66,
+    "text": "Comment Air and I'll send you the link to test it."
+   }
+  ],
+  "transcribed_at": "2026-12-02T07:29:27.492629+00:00"
+ },
+ "DgaPRaRhJ_6": {
+  "url": "https://www.instagram.com/p/DgaPRaRhJ_6/",
+  "owner": "jayantcreates.ai",
+  "group": "Claude content creators",
+  "views": 11359,
+  "score": 3.58,
+  "duration": 47,
+  "hook_spoken": "Claude can now force Instagram to show your reels to your customers and get you a lot of views.",
+  "hook_onscreen": "oniain \u201c 7 BF cxune / poe / Le | / = Ss",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "oniain \u201c 7 BF cxune / poe / Le | / = Ss"
+   },
+   {
+    "t": 1.0,
+    "text": "{CLAUDE CAN NOW FORCE ) / ON AIR / CLAUDE Fut]"
+   },
+   {
+    "t": 2.0,
+    "text": "ON ae |"
+   },
+   {
+    "t": 3.5,
+    "text": "| VOUR CUSTOMERS ] / ON AIR | / panera mecneeetins / (ecne pal por ow / ae ae / 1,000 / SOME BRANDS / ANN"
+   }
+  ],
+  "transcript": "Claude can now force Instagram to show your reels to your customers and get you a lot of views. Most people don't know this. If you go to Claude, Connectors, Custom Connector, and add this link, connect your Instagram, TikTok, and YouTube. Ask Claude to find viral ideas in your niche. Claude will then go to your account and your competitor's accounts, analyze your analytics, and compare them with your competitors. Identify what your customers want. And then create a content calendar. Then you can ask it to create those reels in your voice and tone, and it will create them, plus post them on Instagram, all on autopilot. If you want the setup, comment setup, and Claude will send it to you.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 6.32,
+    "text": "Claude can now force Instagram to show your reels to your customers and get you a lot of views."
+   },
+   {
+    "start": 6.32,
+    "end": 12.96,
+    "text": "Most people don't know this. If you go to Claude, Connectors, Custom Connector, and add this link,"
+   },
+   {
+    "start": 12.96,
+    "end": 19.04,
+    "text": "connect your Instagram, TikTok, and YouTube. Ask Claude to find viral ideas in your niche."
+   },
+   {
+    "start": 19.76,
+    "end": 23.28,
+    "text": "Claude will then go to your account and your competitor's accounts,"
+   },
+   {
+    "start": 23.28,
+    "end": 28.96,
+    "text": "analyze your analytics, and compare them with your competitors. Identify what your customers want."
+   },
+   {
+    "start": 29.68,
+    "end": 36.16,
+    "text": "And then create a content calendar. Then you can ask it to create those reels in your voice and tone,"
+   },
+   {
+    "start": 36.16,
+    "end": 40.88,
+    "text": "and it will create them, plus post them on Instagram, all on autopilot."
+   },
+   {
+    "start": 41.52,
+    "end": 46.4,
+    "text": "If you want the setup, comment setup, and Claude will send it to you."
+   }
+  ],
+  "transcribed_at": "2026-12-02T07:29:27.492629+00:00"
+ },
+ "DgXQLGrgqR3": {
+  "url": "https://www.instagram.com/p/DgXQLGrgqR3/",
+  "owner": "build.with.alan",
+  "group": "Face + screen explainers",
+  "views": 6388,
+  "score": 3.44,
+  "duration": 56,
+  "hook_spoken": "This YouTube channel is called Kokomelon and it has 203 million subscribers, over 230 billion views,",
+  "hook_onscreen": "owl / = Pe / ae) | / Lt pa? / | Recreated / > CoComelon With Al / Se, / YouTube",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "owl / = Pe / ae) | / Lt pa? / | Recreated / > CoComelon With Al / Se, / YouTube"
+   },
+   {
+    "t": 1.0,
+    "text": "ceaksts/ / \u2122~\\ / ELS / \u2014 | eg IO / wit / -_- z_- / @ \u00ae / A | ke / t pete / I Recreated / 7 CoComel\\lon With Al"
+   },
+   {
+    "t": 2.0,
+    "text": "CocCome}lon / CoComelon."
+   },
+   {
+    "t": 3.5,
+    "text": "van Rhymes \u00a9 F subserive } / V7\" / ate million\u201d"
+   }
+  ],
+  "transcript": "This YouTube channel is called Kokomelon and it has 203 million subscribers, over 230 billion views, and FIDQ estimates it makes around 1.7 million per month from YouTube ads alone. And the best part is it only takes two minutes to create these. You used to have to press connector, add your Buzzy NCP, then just ask Claude, create an original kids video inspired by this animation style and format. Claude plans the character scenes in every single shot, then calls the Buzzy AI model to generate the character designs and scene images. Now I just ask Claude to turn all these scenes into animated videos in the same style, and the Buzzy AI model starts generating 4 to 5 videos at the same time. And it just keeps going and you can literally go and make some coffee. When you come back, the whole batch of animated videos is ready to review and post. If you want the setup guide, just come in Buzzy and I'll send it straight over to your DMs.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 6.48,
+    "text": "This YouTube channel is called Kokomelon and it has 203 million subscribers, over 230 billion views,"
+   },
+   {
+    "start": 6.48,
+    "end": 12.24,
+    "text": "and FIDQ estimates it makes around 1.7 million per month from YouTube ads alone."
+   },
+   {
+    "start": 12.24,
+    "end": 15.52,
+    "text": "And the best part is it only takes two minutes to create these."
+   },
+   {
+    "start": 15.52,
+    "end": 18.88,
+    "text": "You used to have to press connector, add your Buzzy NCP,"
+   },
+   {
+    "start": 18.88,
+    "end": 25.28,
+    "text": "then just ask Claude, create an original kids video inspired by this animation style and format."
+   },
+   {
+    "start": 25.28,
+    "end": 28.56,
+    "text": "Claude plans the character scenes in every single shot,"
+   },
+   {
+    "start": 28.56,
+    "end": 33.2,
+    "text": "then calls the Buzzy AI model to generate the character designs and scene images."
+   },
+   {
+    "start": 33.2,
+    "end": 38.0,
+    "text": "Now I just ask Claude to turn all these scenes into animated videos in the same style,"
+   },
+   {
+    "start": 38.0,
+    "end": 42.4,
+    "text": "and the Buzzy AI model starts generating 4 to 5 videos at the same time."
+   },
+   {
+    "start": 42.4,
+    "end": 45.68,
+    "text": "And it just keeps going and you can literally go and make some coffee."
+   },
+   {
+    "start": 45.68,
+    "end": 50.88,
+    "text": "When you come back, the whole batch of animated videos is ready to review and post."
+   },
+   {
+    "start": 50.88,
+    "end": 55.04,
+    "text": "If you want the setup guide, just come in Buzzy and I'll send it straight over to your DMs."
+   }
+  ],
+  "transcribed_at": "2026-12-02T07:29:27.492629+00:00"
+ },
+ "DgaENnbJp1S": {
+  "url": "https://www.instagram.com/p/DgaENnbJp1S/",
+  "owner": "itsmariahbrunner",
+  "group": "Face + screen explainers",
+  "views": 49187,
+  "score": 3.12,
+  "duration": 82,
+  "hook_spoken": "Six months ago, I hadn't made a single dollar from social media.",
+  "hook_onscreen": "tXl / Being delusional made me / \u2014\u2014\u2014 $2M in 6 months g / Nal / ele",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "tXl / Being delusional made me / \u2014\u2014\u2014 $2M in 6 months g / Nal / ele"
+   },
+   {
+    "t": 1.0,
+    "text": "aal / \u00bb Being delusional made me / \u2014\u2014 $2M in 6 months @ / > ~ / / |"
+   },
+   {
+    "t": 2.0,
+    "text": "Being delusional made me / \u2014\u2014 $2M in 6 months g / bagi / \\ * / HM, | / lla / } f"
+   },
+   {
+    "t": 3.5,
+    "text": "eing delusional made me / \u2014\u2014 $2M in 6 months \u00a2 / y / / eo) / =) & / \\\\\\ / 4 . / he\u2019 / \\ . / { i"
+   }
+  ],
+  "transcript": "Six months ago, I hadn't made a single dollar from social media. And in the last few months, I made over $2 million. Six months of being delusional and locking in has completely changed my life. And the biggest reason wasn't views or brand deals or speaking events. It was actually the thing that I love doing the most. The challenge that I built on Circle. And once I launched mine, I got why so many other creators are doing this right now. Jessie Jean launched her challenge on Circle and so did Amy. You can take something that people already ask you about and turn it into a paid challenge that you get to do with them. For example, I post AI tips every single day and people kept asking me for more. So I built a challenge and I gave myself one rule. Over deliver. So it has nearly 15 hours of in-depth trainings and demos and all of the AI agents and skills that I use every single day. And I built it on Circle because I could run the entire challenge there. From taking payments to hosting the lessons and the community. And now I get to watch people take what they learned to start a brand new business or grow the one that they already have. It's easily the most fulfilling part of what I get to do. If you've been sitting on an idea because you're wondering if you're expert enough, think about what people are already asking you for. Maybe it's how you got in shape or how you edit your videos. What could you help someone accomplish in 30 days? Build that and over deliver. And if you've been waiting for a good time to start, Circle's Black Friday offer actually gets you up to 30% off on your first year on business and scale. They never offer discounts, so there has never been a better time to lock in and get delusional. Comment Circle and I'll send you the link.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.5,
+    "text": "Six months ago, I hadn't made a single dollar from social media."
+   },
+   {
+    "start": 3.5,
+    "end": 6.26,
+    "text": "And in the last few months, I made over $2 million."
+   },
+   {
+    "start": 6.26,
+    "end": 10.34,
+    "text": "Six months of being delusional and locking in has completely changed my life."
+   },
+   {
+    "start": 10.34,
+    "end": 13.54,
+    "text": "And the biggest reason wasn't views or brand deals or speaking events."
+   },
+   {
+    "start": 13.54,
+    "end": 15.92,
+    "text": "It was actually the thing that I love doing the most."
+   },
+   {
+    "start": 15.92,
+    "end": 17.6,
+    "text": "The challenge that I built on Circle."
+   },
+   {
+    "start": 17.6,
+    "end": 21.8,
+    "text": "And once I launched mine, I got why so many other creators are doing this right now."
+   },
+   {
+    "start": 21.8,
+    "end": 24.4,
+    "text": "Jessie Jean launched her challenge on Circle and so did Amy."
+   },
+   {
+    "start": 24.4,
+    "end": 27.02,
+    "text": "You can take something that people already ask you about"
+   },
+   {
+    "start": 27.02,
+    "end": 29.44,
+    "text": "and turn it into a paid challenge that you get to do with them."
+   },
+   {
+    "start": 29.44,
+    "end": 33.9,
+    "text": "For example, I post AI tips every single day and people kept asking me for more."
+   },
+   {
+    "start": 33.9,
+    "end": 36.5,
+    "text": "So I built a challenge and I gave myself one rule."
+   },
+   {
+    "start": 36.5,
+    "end": 37.66,
+    "text": "Over deliver."
+   },
+   {
+    "start": 37.66,
+    "end": 41.08,
+    "text": "So it has nearly 15 hours of in-depth trainings and demos"
+   },
+   {
+    "start": 41.08,
+    "end": 43.96,
+    "text": "and all of the AI agents and skills that I use every single day."
+   },
+   {
+    "start": 43.96,
+    "end": 46.84,
+    "text": "And I built it on Circle because I could run the entire challenge there."
+   },
+   {
+    "start": 46.84,
+    "end": 49.54,
+    "text": "From taking payments to hosting the lessons and the community."
+   },
+   {
+    "start": 49.54,
+    "end": 51.88,
+    "text": "And now I get to watch people take what they learned"
+   },
+   {
+    "start": 51.88,
+    "end": 55.04,
+    "text": "to start a brand new business or grow the one that they already have."
+   },
+   {
+    "start": 55.04,
+    "end": 57.92,
+    "text": "It's easily the most fulfilling part of what I get to do."
+   },
+   {
+    "start": 58.02,
+    "end": 61.26,
+    "text": "If you've been sitting on an idea because you're wondering if you're expert enough,"
+   },
+   {
+    "start": 61.26,
+    "end": 63.18,
+    "text": "think about what people are already asking you for."
+   },
+   {
+    "start": 63.18,
+    "end": 66.14,
+    "text": "Maybe it's how you got in shape or how you edit your videos."
+   },
+   {
+    "start": 66.14,
+    "end": 68.38,
+    "text": "What could you help someone accomplish in 30 days?"
+   },
+   {
+    "start": 68.38,
+    "end": 70.26,
+    "text": "Build that and over deliver."
+   },
+   {
+    "start": 70.26,
+    "end": 71.76,
+    "text": "And if you've been waiting for a good time to start,"
+   },
+   {
+    "start": 71.76,
+    "end": 74.48,
+    "text": "Circle's Black Friday offer actually gets you up to 30% off"
+   },
+   {
+    "start": 74.48,
+    "end": 76.18,
+    "text": "on your first year on business and scale."
+   },
+   {
+    "start": 76.18,
+    "end": 79.02,
+    "text": "They never offer discounts, so there has never been a better time"
+   },
+   {
+    "start": 79.02,
+    "end": 80.78,
+    "text": "to lock in and get delusional."
+   },
+   {
+    "start": 80.78,
+    "end": 82.12,
+    "text": "Comment Circle and I'll send you the link."
+   }
+  ],
+  "transcribed_at": "2026-12-02T07:29:27.492629+00:00"
+ },
+ "DgbFvQnx-S7": {
+  "url": "https://www.instagram.com/p/DgbFvQnx-S7/",
+  "owner": "cookin.code",
+  "group": "Claude content creators",
+  "views": 15836,
+  "score": 2.55,
+  "duration": 26,
+  "hook_spoken": "You don't need to pay for AI API keys anymore, because NVIDIA is now giving you free access",
+  "hook_onscreen": "You don't / /mo",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "You don't / /mo"
+   },
+   {
+    "t": 1.0,
+    "text": "Claude Code / $1 00... / ChatGPT / 200..."
+   },
+   {
+    "t": 2.0,
+    "text": "anymore, / Claude Cod / Gemini"
+   },
+   {
+    "t": 3.5,
+    "text": "is now giving"
+   }
+  ],
+  "transcript": "You don't need to pay for AI API keys anymore, because NVIDIA is now giving you free access to over 80 top AI models, completely free, including KIMI, MiniMax, DeepSeek, OpenAI, and more, all in one place. Just head to build.invidia.com and pick any model you want. Then click Generate and it'll create an API key instantly. You can plug it into Claude Code, Cursor, or any AI project you're working on. Follow and comment API, and I'll send you the full setup guide.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.4,
+    "text": "You don't need to pay for AI API keys anymore, because NVIDIA is now giving you free access"
+   },
+   {
+    "start": 4.4,
+    "end": 11.04,
+    "text": "to over 80 top AI models, completely free, including KIMI, MiniMax, DeepSeek, OpenAI,"
+   },
+   {
+    "start": 11.04,
+    "end": 12.88,
+    "text": "and more, all in one place."
+   },
+   {
+    "start": 12.88,
+    "end": 16.08,
+    "text": "Just head to build.invidia.com and pick any model you want."
+   },
+   {
+    "start": 16.08,
+    "end": 19.02,
+    "text": "Then click Generate and it'll create an API key instantly."
+   },
+   {
+    "start": 19.02,
+    "end": 22.98,
+    "text": "You can plug it into Claude Code, Cursor, or any AI project you're working on."
+   },
+   {
+    "start": 22.98,
+    "end": 25.6,
+    "text": "Follow and comment API, and I'll send you the full setup guide."
+   }
+  ],
+  "transcribed_at": "2026-12-02T07:29:27.492629+00:00"
+ },
+ "DgXuXPcOZE2": {
+  "url": "https://www.instagram.com/p/DgXuXPcOZE2/",
+  "owner": "chenbuildsai",
+  "group": "Claude content creators",
+  "views": 19187,
+  "score": 2.04,
+  "duration": 45,
+  "hook_spoken": "Clod's $200 Ultra plan is now free for six months.",
+  "hook_onscreen": "Claude Ultra + video, / Claude Ultra / $200 vs / Thtt / ats",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Claude Ultra + video, / Claude Ultra / $200 vs / Thtt / ats"
+   },
+   {
+    "t": 1.0,
+    "text": "Claude Ultra + video / Claude Ultra / 200 nore"
+   },
+   {
+    "t": 2.0,
+    "text": "Claude Ultra + video / Claude Ultra / VAM / VLUU / mon / Thtt / ~~."
+   },
+   {
+    "t": 3.5,
+    "text": "Claude Ultra + video, / Claude Ultra / CINA / VLUU / mont / o 9 8 G8 G8 @"
+   }
+  ],
+  "transcript": "Clod's $200 Ultra plan is now free for six months. And in this plan, you're getting everything. Clod code, co-work, and all the models like Fable with almost unlimited usage. Opus now can generate unlimited videos for free too. You can make cinematic videos like this, product ads like this, or even a UGC video like this one. To make videos like these, just connect Higgsfield MCP to Clod. Right now you can try it free for three days. Let me show you how. In Clod, open Settings, then Connectors, and add a custom connector. Name it Higgsfield, paste this link, then connect and sign in. Now open a new chat, ask for the video you want, and Clod makes it right there in the same chat. This whole video came from one sentence. You can get 75% off a Higgsfield subscription on Cyber Monday, November 30. It's a one day deal. Comment Clod and I'll DM you both links.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.1,
+    "text": "Clod's $200 Ultra plan is now free for six months."
+   },
+   {
+    "start": 3.1,
+    "end": 4.92,
+    "text": "And in this plan, you're getting everything."
+   },
+   {
+    "start": 4.92,
+    "end": 6.98,
+    "text": "Clod code, co-work, and all the models like Fable"
+   },
+   {
+    "start": 6.98,
+    "end": 8.68,
+    "text": "with almost unlimited usage."
+   },
+   {
+    "start": 8.68,
+    "end": 11.58,
+    "text": "Opus now can generate unlimited videos for free too."
+   },
+   {
+    "start": 11.58,
+    "end": 13.32,
+    "text": "You can make cinematic videos like this,"
+   },
+   {
+    "start": 13.32,
+    "end": 16.6,
+    "text": "product ads like this, or even a UGC video like this one."
+   },
+   {
+    "start": 16.6,
+    "end": 17.66,
+    "text": "To make videos like these,"
+   },
+   {
+    "start": 17.66,
+    "end": 19.74,
+    "text": "just connect Higgsfield MCP to Clod."
+   },
+   {
+    "start": 19.74,
+    "end": 21.48,
+    "text": "Right now you can try it free for three days."
+   },
+   {
+    "start": 21.48,
+    "end": 22.32,
+    "text": "Let me show you how."
+   },
+   {
+    "start": 22.32,
+    "end": 24.8,
+    "text": "In Clod, open Settings, then Connectors,"
+   },
+   {
+    "start": 24.8,
+    "end": 26.48,
+    "text": "and add a custom connector."
+   },
+   {
+    "start": 26.48,
+    "end": 28.32,
+    "text": "Name it Higgsfield, paste this link,"
+   },
+   {
+    "start": 28.32,
+    "end": 29.56,
+    "text": "then connect and sign in."
+   },
+   {
+    "start": 29.6,
+    "end": 31.76,
+    "text": "Now open a new chat, ask for the video you want,"
+   },
+   {
+    "start": 31.76,
+    "end": 34.36,
+    "text": "and Clod makes it right there in the same chat."
+   },
+   {
+    "start": 34.36,
+    "end": 37.08,
+    "text": "This whole video came from one sentence."
+   },
+   {
+    "start": 37.08,
+    "end": 40.32,
+    "text": "You can get 75% off a Higgsfield subscription"
+   },
+   {
+    "start": 40.32,
+    "end": 42.12,
+    "text": "on Cyber Monday, November 30."
+   },
+   {
+    "start": 42.12,
+    "end": 43.28,
+    "text": "It's a one day deal."
+   },
+   {
+    "start": 43.28,
+    "end": 45.52,
+    "text": "Comment Clod and I'll DM you both links."
+   }
+  ],
+  "transcribed_at": "2026-12-02T07:29:27.492629+00:00"
+ },
+ "DgS5a6ktkde": {
+  "url": "https://www.instagram.com/p/DgS5a6ktkde/",
+  "owner": "brainbiteshqq",
+  "group": "Animated explainers",
+  "views": 3315,
+  "score": 2.01,
+  "duration": 57,
+  "hook_spoken": "Your $20 Claude plan shouldn't run out of usage like it's only worth 20 cents.",
+  "hook_onscreen": "// your plan / USAGE 99% / Your $20 / // your plan / $20... / usage / 99% / // usage / 4 Aa aa SEF #5) / 99%",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "// your plan / USAGE 99% / Your $20 / // your plan / $20... / usage / 99% / // usage / 4 Aa aa SEF #5) / 99%"
+   },
+   {
+    "t": 1.0,
+    "text": "// your plan / USAGE 98% / Your 52() Claude / // your plan / $20... / usage / 98% / Gaz / // usage / CA 7 A 7 AEE A / 98%"
+   },
+   {
+    "t": 2.0,
+    "text": "USAGE 96% / // your plan / shouldn\u2019t run / // your plan / $20... / \u00a9 Claude chat / \u00a9 Claude Code / \u00a9 usage limits / usage / Sian / // usage / Gf / A At 4 El i; / 96%"
+   },
+   {
+    "t": 3.5,
+    "text": "// what it feels like / VALUE $20.00 / like it\u2019s 071) / worth / $20.00 / // usage / resets ih 4:59:35 / em \u00ae"
+   }
+  ],
+  "transcript": "Your $20 Claude plan shouldn't run out of usage like it's only worth 20 cents. An anthropic built a fix right into Claude code that can make your limits last way longer. Just switch your main model to Sonnet and type slash advisor Opus. Now Claude splits the work so the expensive model does the thinking and the cheaper one does the actual work. Sonnet becomes your main coder, writing and running all of the code. And Opus acts as its advisor, only stepping in on the hard parts like planning the approach, fixing an error that keeps coming back, or checking the work before it calls it done. Then you can put your sub-agents on Haiku. So small jobs like searching files and web pages run on the cheapest model. That way Opus only runs on the parts that actually matter. And your usage lasts so much longer. So if you want the full setup guide, comment Claude. Because",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 5.36,
+    "text": "Your $20 Claude plan shouldn't run out of usage like it's only worth 20 cents."
+   },
+   {
+    "start": 5.36,
+    "end": 11.36,
+    "text": "An anthropic built a fix right into Claude code that can make your limits last way longer."
+   },
+   {
+    "start": 11.36,
+    "end": 16.0,
+    "text": "Just switch your main model to Sonnet and type slash advisor Opus."
+   },
+   {
+    "start": 16.0,
+    "end": 20.48,
+    "text": "Now Claude splits the work so the expensive model does the thinking"
+   },
+   {
+    "start": 20.48,
+    "end": 23.04,
+    "text": "and the cheaper one does the actual work."
+   },
+   {
+    "start": 23.04,
+    "end": 27.2,
+    "text": "Sonnet becomes your main coder, writing and running all of the code."
+   },
+   {
+    "start": 27.28,
+    "end": 33.84,
+    "text": "And Opus acts as its advisor, only stepping in on the hard parts like planning the approach,"
+   },
+   {
+    "start": 33.84,
+    "end": 38.72,
+    "text": "fixing an error that keeps coming back, or checking the work before it calls it done."
+   },
+   {
+    "start": 38.72,
+    "end": 41.2,
+    "text": "Then you can put your sub-agents on Haiku."
+   },
+   {
+    "start": 41.2,
+    "end": 46.64,
+    "text": "So small jobs like searching files and web pages run on the cheapest model."
+   },
+   {
+    "start": 46.64,
+    "end": 50.48,
+    "text": "That way Opus only runs on the parts that actually matter."
+   },
+   {
+    "start": 50.48,
+    "end": 52.88,
+    "text": "And your usage lasts so much longer."
+   },
+   {
+    "start": 52.88,
+    "end": 56.48,
+    "text": "So if you want the full setup guide, comment Claude."
+   },
+   {
+    "start": 56.48,
+    "end": 57.84,
+    "text": "Because"
+   }
+  ],
+  "transcribed_at": "2026-12-02T07:29:27.492629+00:00"
  }
 }

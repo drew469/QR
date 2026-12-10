@@ -13030,5 +13030,621 @@
    }
   ],
   "transcribed_at": "2026-12-08T22:02:03.982965+00:00"
+ },
+ "Dgu5TPkNzmq": {
+  "url": "https://www.instagram.com/p/Dgu5TPkNzmq/",
+  "owner": "michaelpkocher",
+  "group": "Face + screen explainers",
+  "views": 16699,
+  "score": 4.5,
+  "duration": 58,
+  "hook_spoken": "",
+  "hook_onscreen": "a eg / 7i\\ / Here are the",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "a eg / 7i\\ / Here are the"
+   },
+   {
+    "t": 1.0,
+    "text": "most powerful"
+   },
+   {
+    "t": 2.0,
+    "text": "2 |& / Claude connectors"
+   },
+   {
+    "t": 3.5,
+    "text": "\\\\\\ / or\" / \u2018 i Perplexity / ( (R Perplexity"
+   }
+  ],
+  "transcript": "",
+  "segments": [],
+  "transcribed_at": "2026-12-10T00:31:41.257096+00:00"
+ },
+ "DgtQ6qnnPtq": {
+  "url": "https://www.instagram.com/p/DgtQ6qnnPtq/",
+  "owner": "aiboostlab",
+  "group": "Animated explainers",
+  "views": 1461,
+  "score": 4.06,
+  "duration": 65,
+  "hook_spoken": "This free GitHub repo turns your $20 Claude plan",
+  "hook_onscreen": "FREE GITHUB / $20 / PLAN",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "FREE GITHUB / $20 / PLAN"
+   },
+   {
+    "t": 1.0,
+    "text": "FREE GITHUB / 409775 / PLAN"
+   },
+   {
+    "t": 2.0,
+    "text": "\"Ys / FREE GITHUB\u2019 / REPO / \u201chw \"$20 / 09775 / PLAN / \u00bb @ / . as"
+   },
+   {
+    "t": 3.5,
+    "text": "{IC / - \u201csh / - $100. / MAX PLAN \u00a9 / a rig / a 3 / $20 + $100"
+   }
+  ],
+  "transcript": "This free GitHub repo turns your $20 Claude plan into the $100 Max plan. And with two more free plugins, you can cut your usage by more than half. If you're using Claude code without these, you're wasting a huge part of the plan that you're already paying for. Every time you run a new session, Claude wastes so many tokens trying to understand the same project over and over again, which is probably why you have to keep dropping down a model or wait for your usage limits to reset. So the first tool is Graphify, and it completely stops this. It turns your entire folder into a map of how everything actually connects. So Claude stops rereading every single file, and this one's just crossed 150,000 stars on GitHub. Number two is RTK. When Claude runs commands on your computer, it spits out loads of messy text. RTK cleans it up before Claude ever reads it, and this one will save you up to 90% of usage on everyday commands. Number three is Ponytail. It basically makes Claude write the shortest code that actually works without cutting any corners. So now you can keep using the best models for way longer without actually having to pay for the $100 max plan. If your comments save, I'll send you the links to all three in a full setup.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.28,
+    "text": "This free GitHub repo turns your $20 Claude plan"
+   },
+   {
+    "start": 3.28,
+    "end": 5.4,
+    "text": "into the $100 Max plan."
+   },
+   {
+    "start": 5.4,
+    "end": 6.96,
+    "text": "And with two more free plugins,"
+   },
+   {
+    "start": 6.96,
+    "end": 8.82,
+    "text": "you can cut your usage by more than half."
+   },
+   {
+    "start": 8.82,
+    "end": 10.96,
+    "text": "If you're using Claude code without these,"
+   },
+   {
+    "start": 10.96,
+    "end": 12.54,
+    "text": "you're wasting a huge part of the plan"
+   },
+   {
+    "start": 12.54,
+    "end": 14.36,
+    "text": "that you're already paying for."
+   },
+   {
+    "start": 14.36,
+    "end": 16.04,
+    "text": "Every time you run a new session,"
+   },
+   {
+    "start": 16.04,
+    "end": 17.52,
+    "text": "Claude wastes so many tokens"
+   },
+   {
+    "start": 17.52,
+    "end": 20.4,
+    "text": "trying to understand the same project over and over again,"
+   },
+   {
+    "start": 20.4,
+    "end": 22.28,
+    "text": "which is probably why you have to keep dropping down"
+   },
+   {
+    "start": 22.28,
+    "end": 25.08,
+    "text": "a model or wait for your usage limits to reset."
+   },
+   {
+    "start": 25.08,
+    "end": 26.8,
+    "text": "So the first tool is Graphify,"
+   },
+   {
+    "start": 26.8,
+    "end": 28.52,
+    "text": "and it completely stops this."
+   },
+   {
+    "start": 28.52,
+    "end": 30.56,
+    "text": "It turns your entire folder into a map"
+   },
+   {
+    "start": 30.56,
+    "end": 32.12,
+    "text": "of how everything actually connects."
+   },
+   {
+    "start": 32.12,
+    "end": 34.76,
+    "text": "So Claude stops rereading every single file,"
+   },
+   {
+    "start": 34.76,
+    "end": 37.8,
+    "text": "and this one's just crossed 150,000 stars on GitHub."
+   },
+   {
+    "start": 37.8,
+    "end": 39.16,
+    "text": "Number two is RTK."
+   },
+   {
+    "start": 39.16,
+    "end": 41.06,
+    "text": "When Claude runs commands on your computer,"
+   },
+   {
+    "start": 41.06,
+    "end": 43.0,
+    "text": "it spits out loads of messy text."
+   },
+   {
+    "start": 43.0,
+    "end": 45.16,
+    "text": "RTK cleans it up before Claude ever reads it,"
+   },
+   {
+    "start": 45.16,
+    "end": 47.32,
+    "text": "and this one will save you up to 90% of usage"
+   },
+   {
+    "start": 47.32,
+    "end": 48.64,
+    "text": "on everyday commands."
+   },
+   {
+    "start": 48.64,
+    "end": 50.56,
+    "text": "Number three is Ponytail."
+   },
+   {
+    "start": 50.56,
+    "end": 53.2,
+    "text": "It basically makes Claude write the shortest code"
+   },
+   {
+    "start": 53.2,
+    "end": 55.52,
+    "text": "that actually works without cutting any corners."
+   },
+   {
+    "start": 55.52,
+    "end": 58.26,
+    "text": "So now you can keep using the best models for way longer"
+   },
+   {
+    "start": 58.3,
+    "end": 61.34,
+    "text": "without actually having to pay for the $100 max plan."
+   },
+   {
+    "start": 61.34,
+    "end": 62.58,
+    "text": "If your comments save,"
+   },
+   {
+    "start": 62.58,
+    "end": 65.18,
+    "text": "I'll send you the links to all three in a full setup."
+   }
+  ],
+  "transcribed_at": "2026-12-10T00:31:41.257096+00:00"
+ },
+ "DgrtZE2oBrV": {
+  "url": "https://www.instagram.com/p/DgrtZE2oBrV/",
+  "owner": "ai.zygis",
+  "group": "Face + screen explainers",
+  "views": 9580,
+  "score": 2.79,
+  "duration": 56,
+  "hook_spoken": "Claude just killed Shopify. You can now clone any viral store directly inside of Claude",
+  "hook_onscreen": "CLAUDE JUST KILLED / >. ao",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "CLAUDE JUST KILLED / >. ao"
+   },
+   {
+    "t": 1.0,
+    "text": "e.g / an) / \u2014\u2014\u2014\u2014 / >\u00bb & / CLAUDE JUST KILLED"
+   },
+   {
+    "t": 2.0,
+    "text": "/ecom-scout / Lumora / Sunset lamp - $49 / 41.2M views / ete 95 / 148 active ads / SHOPIFY / vat"
+   },
+   {
+    "t": 3.5,
+    "text": "Find a viral store and rebuild it as my own brand / Plan: rebuild what Lumora does, as your own brand / Lumora / viral - 41. / Claud / epl / ANY VIRAL STORE / \\weat"
+   }
+  ],
+  "transcript": "Claude just killed Shopify. You can now clone any viral store directly inside of Claude So you get a winning business and product without spending a single dollar It's called the ecom skill and it's completely free and it's not one skill either It's 11 of them and every one of them does a different job One finds the most viral ecom stores right now another reverse engineers their marketing strategy Then one sources the product for you and another rebuilds their entire website So you get a winning business and product automatically But the craziest part is when you connect Claude to post hog because Claude will then track where visitors drop off figure out why it happened and Test new versions of your website to find which one makes you the most money possible So your store automatically gets better every day and to set it up Just paste this link inside of Claude and say install skill then connect the post hog MCP to Claude If you want the full setup follow me comment ecom down below and I'll shoot it over",
+  "segments": [
+   {
+    "start": 0.02,
+    "end": 5.2,
+    "text": "Claude just killed Shopify. You can now clone any viral store directly inside of Claude"
+   },
+   {
+    "start": 5.2,
+    "end": 8.64,
+    "text": "So you get a winning business and product without spending a single dollar"
+   },
+   {
+    "start": 8.72,
+    "end": 12.86,
+    "text": "It's called the ecom skill and it's completely free and it's not one skill either"
+   },
+   {
+    "start": 12.96,
+    "end": 16.06,
+    "text": "It's 11 of them and every one of them does a different job"
+   },
+   {
+    "start": 16.3,
+    "end": 21.74,
+    "text": "One finds the most viral ecom stores right now another reverse engineers their marketing strategy"
+   },
+   {
+    "start": 21.86,
+    "end": 26.42,
+    "text": "Then one sources the product for you and another rebuilds their entire website"
+   },
+   {
+    "start": 26.66,
+    "end": 29.92,
+    "text": "So you get a winning business and product automatically"
+   },
+   {
+    "start": 30.06,
+    "end": 35.56,
+    "text": "But the craziest part is when you connect Claude to post hog because Claude will then track where visitors drop off"
+   },
+   {
+    "start": 35.74,
+    "end": 37.54,
+    "text": "figure out why it happened and"
+   },
+   {
+    "start": 37.54,
+    "end": 41.58,
+    "text": "Test new versions of your website to find which one makes you the most money possible"
+   },
+   {
+    "start": 41.58,
+    "end": 45.24,
+    "text": "So your store automatically gets better every day and to set it up"
+   },
+   {
+    "start": 45.34,
+    "end": 51.22,
+    "text": "Just paste this link inside of Claude and say install skill then connect the post hog MCP to Claude"
+   },
+   {
+    "start": 51.22,
+    "end": 56.06,
+    "text": "If you want the full setup follow me comment ecom down below and I'll shoot it over"
+   }
+  ],
+  "transcribed_at": "2026-12-10T00:31:41.257096+00:00"
+ },
+ "Dgr27Z1xNRs": {
+  "url": "https://www.instagram.com/p/Dgr27Z1xNRs/",
+  "owner": "jayantcreates.ai",
+  "group": "Claude content creators",
+  "views": 7182,
+  "score": 2.46,
+  "duration": 23,
+  "hook_spoken": "AI video just became basically free.",
+  "hook_onscreen": "Ootto x HappyWan / Al ME Just Got Stupid Cheap / HappyWan $0.05 / \u2014h ee / wm Seedance 2.5 $0.18 / VAGZA",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Ootto x HappyWan / Al ME Just Got Stupid Cheap / HappyWan $0.05 / \u2014h ee / wm Seedance 2.5 $0.18 / VAGZA"
+   },
+   {
+    "t": 1.0,
+    "text": "Ootto x HappyWan / Al Video Just Got Stupid Cheap / Ha eye n $0.16 / Seeda nce 2.5 $0.53 / V4 \\- / \u2014-_"
+   },
+   {
+    "t": 2.0,
+    "text": "Ootto x HappyWan / Al ME Just Got Stupid Cheap / HappyWan $0.32 / wm Seedance 2.5 $1.07 / eat"
+   },
+   {
+    "t": 3.5,
+    "text": "Ootto x HappyWan / Al Video Just Got Stupid Cheap / Ha ae n $0.56 / Beccanice 2.5 $1.87"
+   }
+  ],
+  "transcript": "AI video just became basically free. This is Happy Wan, and it's a third of the cost of Cdance 2.5. So we're comparing weather, VFX, back to the original, lighting, object replacement, character replacement. This is the total cost of all of the videos. Comment happy to try Happy Wan today.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.32,
+    "text": "AI video just became basically free."
+   },
+   {
+    "start": 3.32,
+    "end": 8.72,
+    "text": "This is Happy Wan, and it's a third of the cost of Cdance 2.5."
+   },
+   {
+    "start": 8.72,
+    "end": 17.12,
+    "text": "So we're comparing weather, VFX, back to the original, lighting, object replacement, character replacement."
+   },
+   {
+    "start": 17.12,
+    "end": 20.32,
+    "text": "This is the total cost of all of the videos."
+   },
+   {
+    "start": 20.32,
+    "end": 23.04,
+    "text": "Comment happy to try Happy Wan today."
+   }
+  ],
+  "transcribed_at": "2026-12-10T00:31:41.257096+00:00"
+ },
+ "Dgqow7OT-0k": {
+  "url": "https://www.instagram.com/p/Dgqow7OT-0k/",
+  "owner": "nick_saraev",
+  "group": "Big AI educators",
+  "views": 159985,
+  "score": 2.08,
+  "duration": 43,
+  "hook_spoken": "Claude is now taking architects jobs, because you can turn a photo of literally any floor plan",
+  "hook_onscreen": "Alis taking / = it a / ell / Shy / Claude / Vea)",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Alis taking / = it a / ell / Shy / Claude / Vea)"
+   },
+   {
+    "t": 1.0,
+    "text": "Alis taking / \u201ci architects\u2019 jobs? * / Se!"
+   },
+   {
+    "t": 2.0,
+    "text": "Se |"
+   },
+   {
+    "t": 3.5,
+    "text": "ope / Loa / any (EEG / ee a ae"
+   }
+  ],
+  "transcript": "Claude is now taking architects jobs, because you can turn a photo of literally any floor plan into a full 3D house that you can walk through using only Claude code. Let me show you how. First, upload a photo of your floor plan to Claude code and ask it to use Blender to build the whole house in 3D with furniture, wall paint, and lights in every room. Then draw one line across your plan and that'll become your camera moving through every room. Next, Claude will make a realistic picture of each room so the AI knows exactly how every room should look. And finally, Claude will send it all to Seedance 2.5 through Higgsfield's MCP. This will generate an ultra-realistic render of walking through an entire house following your exact path, with the same layout, lighting, and materials in every room. Realtors are paying thousands of dollars for walkthroughs just like this right now. And if you want the full guide with all the prompts I use for this, just comment workflow down below and I'll send it to you.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 1.96,
+    "text": "Claude is now taking architects jobs,"
+   },
+   {
+    "start": 1.96,
+    "end": 4.08,
+    "text": "because you can turn a photo of literally any floor plan"
+   },
+   {
+    "start": 4.08,
+    "end": 6.24,
+    "text": "into a full 3D house that you can walk through"
+   },
+   {
+    "start": 6.24,
+    "end": 7.56,
+    "text": "using only Claude code."
+   },
+   {
+    "start": 7.56,
+    "end": 8.4,
+    "text": "Let me show you how."
+   },
+   {
+    "start": 8.4,
+    "end": 10.72,
+    "text": "First, upload a photo of your floor plan to Claude code"
+   },
+   {
+    "start": 10.72,
+    "end": 13.32,
+    "text": "and ask it to use Blender to build the whole house in 3D"
+   },
+   {
+    "start": 13.32,
+    "end": 15.44,
+    "text": "with furniture, wall paint, and lights in every room."
+   },
+   {
+    "start": 15.44,
+    "end": 17.3,
+    "text": "Then draw one line across your plan"
+   },
+   {
+    "start": 17.3,
+    "end": 19.64,
+    "text": "and that'll become your camera moving through every room."
+   },
+   {
+    "start": 19.64,
+    "end": 22.04,
+    "text": "Next, Claude will make a realistic picture of each room"
+   },
+   {
+    "start": 22.04,
+    "end": 24.16,
+    "text": "so the AI knows exactly how every room should look."
+   },
+   {
+    "start": 24.16,
+    "end": 26.68,
+    "text": "And finally, Claude will send it all to Seedance 2.5"
+   },
+   {
+    "start": 26.68,
+    "end": 27.88,
+    "text": "through Higgsfield's MCP."
+   },
+   {
+    "start": 27.88,
+    "end": 29.76,
+    "text": "This will generate an ultra-realistic render"
+   },
+   {
+    "start": 29.76,
+    "end": 31.36,
+    "text": "of walking through an entire house"
+   },
+   {
+    "start": 31.36,
+    "end": 32.76,
+    "text": "following your exact path,"
+   },
+   {
+    "start": 32.76,
+    "end": 35.2,
+    "text": "with the same layout, lighting, and materials in every room."
+   },
+   {
+    "start": 35.2,
+    "end": 36.84,
+    "text": "Realtors are paying thousands of dollars"
+   },
+   {
+    "start": 36.84,
+    "end": 38.32,
+    "text": "for walkthroughs just like this right now."
+   },
+   {
+    "start": 38.32,
+    "end": 39.28,
+    "text": "And if you want the full guide"
+   },
+   {
+    "start": 39.28,
+    "end": 40.46,
+    "text": "with all the prompts I use for this,"
+   },
+   {
+    "start": 40.46,
+    "end": 43.12,
+    "text": "just comment workflow down below and I'll send it to you."
+   }
+  ],
+  "transcribed_at": "2026-12-10T00:31:41.257096+00:00"
+ },
+ "DgsMM1NBGH0": {
+  "url": "https://www.instagram.com/p/DgsMM1NBGH0/",
+  "owner": "champmack",
+  "group": "Face + screen explainers",
+  "views": 14186,
+  "score": 2.08,
+  "duration": 41,
+  "hook_spoken": "This is the most powerful Claude skill ever made and almost nobody knows it exists.",
+  "hook_onscreen": "The Most Powerful Claude Skill / Nobody Knows abou / This is the",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "The Most Powerful Claude Skill / Nobody Knows abou / This is the"
+   },
+   {
+    "t": 1.0,
+    "text": "The Most Powerful Claude Skill / Nobody Knows About / $ (+$4,800 / ies bad / most powerful Claude"
+   },
+   {
+    "t": 2.0,
+    "text": "The Most Powerful Claude Skill / Nobody Knows About / $ (+$4,800 / * *& & & & New Review / +30 Leads / skill ever made / N\u201c\\"
+   },
+   {
+    "t": 3.5,
+    "text": "The Most Powerful Claude Skill / Nobody Knows About / and almost nobody"
+   }
+  ],
+  "transcript": "This is the most powerful Claude skill ever made and almost nobody knows it exists. Someone built a skill that hunts down every other skill you'll ever need. And if you run a business, this will save you thousands of hours in 2027. Here's how it works. It taps into a massive library of over a million Claude skills. So you just tell it what you're trying to do, running Google ads, following up with leads, managing your reviews. And then it scans the whole library for that exact job and installs the best skill for you. This is literally the one skill that gets you every other skill. So your Claude instantly becomes an expert at whatever you need. It's already been installed over 4 million times and I rebuilt my own version, specifically for business owners. If you want it, just comment finder and I'll send you mine.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.56,
+    "text": "This is the most powerful Claude skill ever made and almost nobody knows it exists."
+   },
+   {
+    "start": 4.56,
+    "end": 8.32,
+    "text": "Someone built a skill that hunts down every other skill you'll ever need."
+   },
+   {
+    "start": 8.32,
+    "end": 11.84,
+    "text": "And if you run a business, this will save you thousands of hours in 2027."
+   },
+   {
+    "start": 11.84,
+    "end": 12.72,
+    "text": "Here's how it works."
+   },
+   {
+    "start": 12.72,
+    "end": 16.24,
+    "text": "It taps into a massive library of over a million Claude skills."
+   },
+   {
+    "start": 16.24,
+    "end": 18.56,
+    "text": "So you just tell it what you're trying to do, running Google ads,"
+   },
+   {
+    "start": 18.56,
+    "end": 20.72,
+    "text": "following up with leads, managing your reviews."
+   },
+   {
+    "start": 20.72,
+    "end": 25.92,
+    "text": "And then it scans the whole library for that exact job and installs the best skill for you."
+   },
+   {
+    "start": 25.92,
+    "end": 29.2,
+    "text": "This is literally the one skill that gets you every other skill."
+   },
+   {
+    "start": 29.2,
+    "end": 32.4,
+    "text": "So your Claude instantly becomes an expert at whatever you need."
+   },
+   {
+    "start": 32.4,
+    "end": 36.24,
+    "text": "It's already been installed over 4 million times and I rebuilt my own version,"
+   },
+   {
+    "start": 36.24,
+    "end": 38.16,
+    "text": "specifically for business owners."
+   },
+   {
+    "start": 38.16,
+    "end": 40.96,
+    "text": "If you want it, just comment finder and I'll send you mine."
+   }
+  ],
+  "transcribed_at": "2026-12-10T00:31:41.257096+00:00"
  }
 }

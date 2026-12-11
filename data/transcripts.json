@@ -13646,5 +13646,1021 @@
    }
   ],
   "transcribed_at": "2026-12-10T00:31:41.257096+00:00"
+ },
+ "DgvybNaxA3e": {
+  "url": "https://www.instagram.com/p/DgvybNaxA3e/",
+  "owner": "michaelpkocher",
+  "group": "Face + screen explainers",
+  "views": 292721,
+  "score": 58.03,
+  "duration": 38,
+  "hook_spoken": "There's a huge gap between how engineers and anthropic are using AI and how we and everyone",
+  "hook_onscreen": "Anthropic / Everyone else / CoA / There's a huge / Al's",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Anthropic / Everyone else / CoA / There's a huge / Al's"
+   },
+   {
+    "t": 1.0,
+    "text": "Anth / , ropic / Everyone else / ss) / There's a huge"
+   },
+   {
+    "t": 2.0,
+    "text": "Anthropic / else / LEQ / how engineers / wen"
+   },
+   {
+    "t": 3.5,
+    "text": "Anthropic / and Anthropic"
+   }
+  ],
+  "transcript": "There's a huge gap between how engineers and anthropic are using AI and how we and everyone else is. Most teams are stuck writing massive detailed prompts and that's why they keep getting generic answers back. You see, anthropic's own guide for Claude points the other way. If you want to do the same, use this framework called the prompt pyramid. Tell Claude the finished thing you want, not the steps. Second, have it research the best way to do the job before it starts. And third, have it interview you until you get what you want. Last, show what good looks like with some real examples that you've found that match your taste. Send this to your entire team.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 5.52,
+    "text": "There's a huge gap between how engineers and anthropic are using AI and how we and everyone"
+   },
+   {
+    "start": 5.52,
+    "end": 6.52,
+    "text": "else is."
+   },
+   {
+    "start": 6.52,
+    "end": 11.34,
+    "text": "Most teams are stuck writing massive detailed prompts and that's why they keep getting generic"
+   },
+   {
+    "start": 11.34,
+    "end": 12.34,
+    "text": "answers back."
+   },
+   {
+    "start": 12.34,
+    "end": 16.2,
+    "text": "You see, anthropic's own guide for Claude points the other way."
+   },
+   {
+    "start": 16.2,
+    "end": 20.08,
+    "text": "If you want to do the same, use this framework called the prompt pyramid."
+   },
+   {
+    "start": 20.08,
+    "end": 23.2,
+    "text": "Tell Claude the finished thing you want, not the steps."
+   },
+   {
+    "start": 23.2,
+    "end": 27.48,
+    "text": "Second, have it research the best way to do the job before it starts."
+   },
+   {
+    "start": 27.48,
+    "end": 31.0,
+    "text": "And third, have it interview you until you get what you want."
+   },
+   {
+    "start": 31.0,
+    "end": 35.88,
+    "text": "Last, show what good looks like with some real examples that you've found that match your"
+   },
+   {
+    "start": 35.88,
+    "end": 36.88,
+    "text": "taste."
+   },
+   {
+    "start": 36.88,
+    "end": 37.88,
+    "text": "Send this to your entire team."
+   }
+  ],
+  "transcribed_at": "2026-12-11T03:00:07.029228+00:00"
+ },
+ "DgxoXNiNAOp": {
+  "url": "https://www.instagram.com/p/DgxoXNiNAOp/",
+  "owner": "brainbiteshqq",
+  "group": "Animated explainers",
+  "views": 22759,
+  "score": 10.39,
+  "duration": 48,
+  "hook_spoken": "How is everyone's Claude code running all day while mine taps out in 10 minutes?",
+  "hook_onscreen": "// claude code / STATUS punning / te | / pip Y / How is / sSSnaTsSSETSSSSSESSSSSTTSSSTE / BATTS: / esoaaah / Sg EUBRINE SUL TES / sssassssates / ssonagsseesss582Ssssgstessiite",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "// claude code / STATUS punning / te | / pip Y / How is / sSSnaTsSSETSSSSSESSSSSTTSSSTE / BATTS: / esoaaah / Sg EUBRINE SUL TES / sssassssates / ssonagsseesss582Ssssgstessiite"
+   },
+   {
+    "t": 1.0,
+    "text": "// claude code / STATUS: punning / How is 2 / Claude Code / RURAENS A / ALL DAY / RUNNING ALL DAY / speeesesS8533"
+   },
+   {
+    "t": 2.0,
+    "text": "claude code / UPTIME / day / @)- / 10:07 / a \u2014 / 10:8 / sssnsssssst"
+   },
+   {
+    "t": 3.5,
+    "text": "// mine / TIME LEFT 8:09 / 0:0 / // time until\u201cthe Limit / \u201cSo"
+   }
+  ],
+  "transcript": "How is everyone's Claude code running all day while mine taps out in 10 minutes? Anthropic just released a solution that'll cut your usage by 50% or more. All you have to do is run this command, and Claude will start using all of its three models at once, depending on the task, where the expensive model does the thinking and the cheaper models do the actual work. So Sonnet will become your main coder, both writing and running the code, and Opus will act as its advisor, only jumping in on the hard parts, like writing the plan or fixing an error that keeps coming back, or checking the work once it's done. Plus, it runs your subagents on Haiku to handle the small tasks, like searching files and web pages. That way, Opus only ever has to run on the parts that matter, and your limits will last way longer. So, if you want the full setup guide, comment, advisor.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.4,
+    "text": "How is everyone's Claude code running all day while mine taps out in 10 minutes?"
+   },
+   {
+    "start": 4.4,
+    "end": 9.0,
+    "text": "Anthropic just released a solution that'll cut your usage by 50% or more."
+   },
+   {
+    "start": 9.0,
+    "end": 11.0,
+    "text": "All you have to do is run this command,"
+   },
+   {
+    "start": 11.0,
+    "end": 14.2,
+    "text": "and Claude will start using all of its three models at once,"
+   },
+   {
+    "start": 14.2,
+    "end": 17.5,
+    "text": "depending on the task, where the expensive model does the thinking"
+   },
+   {
+    "start": 17.5,
+    "end": 19.6,
+    "text": "and the cheaper models do the actual work."
+   },
+   {
+    "start": 19.6,
+    "end": 23.7,
+    "text": "So Sonnet will become your main coder, both writing and running the code,"
+   },
+   {
+    "start": 23.7,
+    "end": 27.4,
+    "text": "and Opus will act as its advisor, only jumping in on the hard parts,"
+   },
+   {
+    "start": 27.4,
+    "end": 30.9,
+    "text": "like writing the plan or fixing an error that keeps coming back,"
+   },
+   {
+    "start": 30.9,
+    "end": 32.6,
+    "text": "or checking the work once it's done."
+   },
+   {
+    "start": 32.6,
+    "end": 36.3,
+    "text": "Plus, it runs your subagents on Haiku to handle the small tasks,"
+   },
+   {
+    "start": 36.3,
+    "end": 38.4,
+    "text": "like searching files and web pages."
+   },
+   {
+    "start": 38.4,
+    "end": 41.7,
+    "text": "That way, Opus only ever has to run on the parts that matter,"
+   },
+   {
+    "start": 41.7,
+    "end": 43.7,
+    "text": "and your limits will last way longer."
+   },
+   {
+    "start": 43.7,
+    "end": 46.9,
+    "text": "So, if you want the full setup guide, comment, advisor."
+   }
+  ],
+  "transcribed_at": "2026-12-11T03:00:07.029228+00:00"
+ },
+ "DgxYifnNuUe": {
+  "url": "https://www.instagram.com/p/DgxYifnNuUe/",
+  "owner": "michaelpkocher",
+  "group": "Face + screen explainers",
+  "views": 48967,
+  "score": 9.71,
+  "duration": 55,
+  "hook_spoken": "People are getting sued over their websites and vibe coding makes those mistakes really easy to make.",
+  "hook_onscreen": "UNITED STATES DISTRICT COURT / for the / Western District of Texas / JANE DOE / Civil Action No. 1:26-c / 41482 / YOUR BUSINESS LL / Defendant / SUMMONS INAC / IL ACTION / To: / (Defendant's name and address) / Your Business LLC / 100 Con; / Ave / Austin, T) / A lawsuit has been filed / against you. / Within 21 days after service of this summons on you (not counting the day you rece / must serve o",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "UNITED STATES DISTRICT COURT / for the / Western District of Texas / JANE DOE / Civil Action No. 1:26-c / 41482 / YOUR BUSINESS LL / Defendant / SUMMONS INAC / IL ACTION / To: / (Defendant's name and address) / Your Business LLC / 100 Con; / Ave / Austin, T) / A lawsuit has been filed / against you. / Within 21 days after service of this summons on you (not counting the day you rece / must serve o"
+   },
+   {
+    "t": 1.0,
+    "text": "Civil Action No. / 26-cv-( / SSL / SUMMONS IN A CIVIL ACTION / To: (Defendant's / 1 address) / Your Busine: / LLC / 100 Congr / Ave / Austin, TX 78701 / A lawsuit has been filed / against you. / Within 21 de / fter / service of this summons on you (not counting the day you re: / ived / mus! / e on the plaintiff an answer to the attached complaint or a motion under Rule | / Federal Rules of Civil P"
+   },
+   {
+    "t": 2.0,
+    "text": "YOUR BUSINESS LLC / Defendant / SUMMONS IN A CIVIL ACTION / To: / (Defend / name and address) / Your Bu / ness LLC / 100 Congress Ave / Austin, TX 78701 / A lawsuit has been filed / against you. / Within 2 / fter service of this summons on you (not counting the day you re / must serve on the plaintiff an answer to the attached complaint or a motion under / Federal Rules of Civil Procedure. / If yo"
+   },
+   {
+    "t": 3.5,
+    "text": "Vibe eel / | Claude | / 6+Bbse / and vibe coding"
+   }
+  ],
+  "transcript": "People are getting sued over their websites and vibe coding makes those mistakes really easy to make. Here's a prompt that you can run to fix that. Hey Claude, I don't want my vibe coded website to get sued. So please add a privacy policy, terms and conditions, and a cookie policy. Check if I need cookie consent, add a refund policy, and a consent on every form. Make the site accessible. Alt text, color contrast, forms, use for keyboard only users, and anything else that might violate accessibility. Remove fake reviews and any claim we can't back up. Add our website details and check the copyright on every image, check the laws where we operate, and flag any other risk that might put us in danger. Claude can catch a lot of the mistakes that are commonly made by people. And those accessibility lawyers, they like to come at you. So make sure that your site is really accessible. Comment lawyer and I'll send you the questions to take to that lawyer before your site goes live.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 6.32,
+    "text": "People are getting sued over their websites and vibe coding makes those mistakes really easy to make."
+   },
+   {
+    "start": 6.32,
+    "end": 8.16,
+    "text": "Here's a prompt that you can run to fix that."
+   },
+   {
+    "start": 8.16,
+    "end": 11.12,
+    "text": "Hey Claude, I don't want my vibe coded website to get sued."
+   },
+   {
+    "start": 11.12,
+    "end": 15.52,
+    "text": "So please add a privacy policy, terms and conditions, and a cookie policy."
+   },
+   {
+    "start": 15.52,
+    "end": 20.48,
+    "text": "Check if I need cookie consent, add a refund policy, and a consent on every form."
+   },
+   {
+    "start": 20.48,
+    "end": 22.08,
+    "text": "Make the site accessible."
+   },
+   {
+    "start": 22.08,
+    "end": 26.16,
+    "text": "Alt text, color contrast, forms, use for keyboard only users,"
+   },
+   {
+    "start": 26.16,
+    "end": 28.88,
+    "text": "and anything else that might violate accessibility."
+   },
+   {
+    "start": 28.88,
+    "end": 32.08,
+    "text": "Remove fake reviews and any claim we can't back up."
+   },
+   {
+    "start": 32.08,
+    "end": 35.44,
+    "text": "Add our website details and check the copyright on every image,"
+   },
+   {
+    "start": 35.44,
+    "end": 40.08,
+    "text": "check the laws where we operate, and flag any other risk that might put us in danger."
+   },
+   {
+    "start": 40.08,
+    "end": 44.24,
+    "text": "Claude can catch a lot of the mistakes that are commonly made by people."
+   },
+   {
+    "start": 44.24,
+    "end": 47.04,
+    "text": "And those accessibility lawyers, they like to come at you."
+   },
+   {
+    "start": 47.04,
+    "end": 49.84,
+    "text": "So make sure that your site is really accessible."
+   },
+   {
+    "start": 49.84,
+    "end": 54.4,
+    "text": "Comment lawyer and I'll send you the questions to take to that lawyer before your site goes live."
+   }
+  ],
+  "transcribed_at": "2026-12-11T03:00:07.029228+00:00"
+ },
+ "Dgvie67hqvI": {
+  "url": "https://www.instagram.com/p/Dgvie67hqvI/",
+  "owner": "chase.h.ai",
+  "group": "Face + screen explainers",
+  "views": 27838,
+  "score": 4.06,
+  "duration": 47,
+  "hook_spoken": "The new number one video model in the world just dropped.",
+  "hook_onscreen": "the new #1 Al video model / =\" |= / ped / \u2014 THE NEW NUMBER / ~ &",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "the new #1 Al video model / =\" |= / ped / \u2014 THE NEW NUMBER / ~ &"
+   },
+   {
+    "t": 1.0,
+    "text": "the new #) / Al video model / ir ala / aes / | ONE VIDEO MODEL / a Ti / , &"
+   },
+   {
+    "t": 2.0,
+    "text": "the new #1 Al video model / =\" |= / ped / IN THE WORLD / Bil / mma | / aaa"
+   },
+   {
+    "t": 3.5,
+    "text": "HIGGSFIELD VIDEO ARENA / 22227 / = = 8 8 8 / 1193"
+   }
+  ],
+  "transcript": "The new number one video model in the world just dropped. For the past week, a mystery video model named Black Falcon has been number one in Higgs Fields Video Arena. Arena is basically a Pepsi challenge for AI video. A user sees two videos from two different video generators and they blind choose which one they like the best. And in that format, Black Falcon has been dominating. Turns out Black Falcon is happy one and it just launched on Higgs Field. It's 2.5 times cheaper than Seed Dance. It can create 45 second videos and it can take up to 50 reference images as well as reference videos. This thing does ads, cinematics, any sort of AI video you want, it can create. And you can run the whole thing inside of cloud using the Higgs Field MCP. So if you want the whole set of guide, just comment one and I'll send it to you.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.36,
+    "text": "The new number one video model in the world just dropped."
+   },
+   {
+    "start": 3.36,
+    "end": 7.0,
+    "text": "For the past week, a mystery video model named Black Falcon"
+   },
+   {
+    "start": 7.0,
+    "end": 9.8,
+    "text": "has been number one in Higgs Fields Video Arena."
+   },
+   {
+    "start": 9.8,
+    "end": 12.44,
+    "text": "Arena is basically a Pepsi challenge for AI video."
+   },
+   {
+    "start": 12.44,
+    "end": 16.36,
+    "text": "A user sees two videos from two different video generators"
+   },
+   {
+    "start": 16.36,
+    "end": 19.12,
+    "text": "and they blind choose which one they like the best."
+   },
+   {
+    "start": 19.12,
+    "end": 22.4,
+    "text": "And in that format, Black Falcon has been dominating."
+   },
+   {
+    "start": 22.4,
+    "end": 24.8,
+    "text": "Turns out Black Falcon is happy one"
+   },
+   {
+    "start": 24.8,
+    "end": 26.22,
+    "text": "and it just launched on Higgs Field."
+   },
+   {
+    "start": 26.22,
+    "end": 28.56,
+    "text": "It's 2.5 times cheaper than Seed Dance."
+   },
+   {
+    "start": 28.6,
+    "end": 30.56,
+    "text": "It can create 45 second videos"
+   },
+   {
+    "start": 30.56,
+    "end": 33.56,
+    "text": "and it can take up to 50 reference images"
+   },
+   {
+    "start": 33.56,
+    "end": 34.84,
+    "text": "as well as reference videos."
+   },
+   {
+    "start": 34.84,
+    "end": 36.92,
+    "text": "This thing does ads, cinematics,"
+   },
+   {
+    "start": 36.92,
+    "end": 39.52,
+    "text": "any sort of AI video you want, it can create."
+   },
+   {
+    "start": 39.52,
+    "end": 41.4,
+    "text": "And you can run the whole thing inside of cloud"
+   },
+   {
+    "start": 41.4,
+    "end": 43.12,
+    "text": "using the Higgs Field MCP."
+   },
+   {
+    "start": 43.12,
+    "end": 44.96,
+    "text": "So if you want the whole set of guide,"
+   },
+   {
+    "start": 44.96,
+    "end": 47.2,
+    "text": "just comment one and I'll send it to you."
+   }
+  ],
+  "transcribed_at": "2026-12-11T03:00:07.029228+00:00"
+ },
+ "DgxYyHGqj2p": {
+  "url": "https://www.instagram.com/p/DgxYyHGqj2p/",
+  "owner": "jayantcreates.ai",
+  "group": "Claude content creators",
+  "views": 8963,
+  "score": 3.07,
+  "duration": 116,
+  "hook_spoken": "I wish Lola was obsessed with me.",
+  "hook_onscreen": "\u201c\u2018? / % 9\\ / jf \\",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "\u201c\u2018? / % 9\\ / jf \\"
+   },
+   {
+    "t": 1.0,
+    "text": "\u00e9.."
+   },
+   {
+    "t": 2.0,
+    "text": "OBSESSED / if \\"
+   },
+   {
+    "t": 3.5,
+    "text": "ots / seo / \u2014\u2014 an / j . / 4 \u2018"
+   }
+  ],
+  "transcript": "I wish Lola was obsessed with me. This is the second floor. How do you know my favorites? I know everything about you. We met yesterday. Exactly. You don't even have a membership. I do now. I signed up this morning. Why is that our wedding photo? We're not married. Yet? I just want to be a millionaire. Say less. I have an idea. Dad, look what Theo made! How much? 500? Fine. Post it. You're lucky she likes you. Yes! Thank you! Thank you! The bakery ad got 10 views. 10? I booked 12 more shops so you can practice. Practice with what? With this. Whoa. This is crazy. We did it. I think we should take a break. A break? You're not going anywhere. You can't leave me. She's crazy, but it worked. If you want to create videos like this one, go to Claude and add this connector. Okay, I can't tell all this right now. Just comment auto and I'll send you a step-by-step guide.",
+  "segments": [
+   {
+    "start": 0.72,
+    "end": 2.72,
+    "text": "I wish Lola was obsessed with me."
+   },
+   {
+    "start": 8.74,
+    "end": 9.74,
+    "text": "This is the second floor."
+   },
+   {
+    "start": 9.74,
+    "end": 14.94,
+    "text": "How do you know my favorites?"
+   },
+   {
+    "start": 14.94,
+    "end": 16.94,
+    "text": "I know everything about you."
+   },
+   {
+    "start": 17.94,
+    "end": 18.94,
+    "text": "We met yesterday."
+   },
+   {
+    "start": 18.94,
+    "end": 19.94,
+    "text": "Exactly."
+   },
+   {
+    "start": 22.94,
+    "end": 24.94,
+    "text": "You don't even have a membership."
+   },
+   {
+    "start": 24.94,
+    "end": 26.94,
+    "text": "I do now. I signed up this morning."
+   },
+   {
+    "start": 26.94,
+    "end": 29.94,
+    "text": "Why is that our wedding photo? We're not married."
+   },
+   {
+    "start": 30.94,
+    "end": 31.94,
+    "text": "Yet?"
+   },
+   {
+    "start": 31.94,
+    "end": 35.48,
+    "text": "I just want to be a millionaire."
+   },
+   {
+    "start": 38.85,
+    "end": 40.85,
+    "text": "Say less. I have an idea."
+   },
+   {
+    "start": 41.85,
+    "end": 43.85,
+    "text": "Dad, look what Theo made!"
+   },
+   {
+    "start": 44.85,
+    "end": 45.85,
+    "text": "How much?"
+   },
+   {
+    "start": 45.85,
+    "end": 46.85,
+    "text": "500?"
+   },
+   {
+    "start": 46.85,
+    "end": 51.45,
+    "text": "Fine. Post it. You're lucky she likes you."
+   },
+   {
+    "start": 51.45,
+    "end": 56.98,
+    "text": "Yes! Thank you! Thank you!"
+   },
+   {
+    "start": 56.98,
+    "end": 58.98,
+    "text": "The bakery ad got 10 views."
+   },
+   {
+    "start": 59.98,
+    "end": 60.98,
+    "text": "10?"
+   },
+   {
+    "start": 60.98,
+    "end": 63.98,
+    "text": "I booked 12 more shops so you can practice."
+   },
+   {
+    "start": 63.98,
+    "end": 64.98,
+    "text": "Practice with what?"
+   },
+   {
+    "start": 64.98,
+    "end": 65.98,
+    "text": "With this."
+   },
+   {
+    "start": 66.98,
+    "end": 78.46,
+    "text": "Whoa. This is crazy. We did it."
+   },
+   {
+    "start": 79.46,
+    "end": 81.46,
+    "text": "I think we should take a break."
+   },
+   {
+    "start": 82.46,
+    "end": 83.46,
+    "text": "A break?"
+   },
+   {
+    "start": 83.46,
+    "end": 94.62,
+    "text": "You're not going anywhere. You can't leave me."
+   },
+   {
+    "start": 97.62,
+    "end": 102.37,
+    "text": "She's crazy, but it worked."
+   },
+   {
+    "start": 103.37,
+    "end": 107.37,
+    "text": "If you want to create videos like this one, go to Claude and add this connector."
+   },
+   {
+    "start": 107.37,
+    "end": 110.37,
+    "text": "Okay, I can't tell all this right now."
+   },
+   {
+    "start": 110.37,
+    "end": 113.37,
+    "text": "Just comment auto and I'll send you a step-by-step guide."
+   }
+  ],
+  "transcribed_at": "2026-12-11T03:00:07.029228+00:00"
+ },
+ "DgxiQ39hp06": {
+  "url": "https://www.instagram.com/p/DgxiQ39hp06/",
+  "owner": "nick_saraev",
+  "group": "Big AI educators",
+  "views": 168122,
+  "score": 2.19,
+  "duration": 41,
+  "hook_spoken": "You don't need a $20,000 computer to run high quality free AI models anymore.",
+  "hook_onscreen": "5 Fe / You Can Run Al Models / you don't",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "5 Fe / You Can Run Al Models / you don't"
+   },
+   {
+    "t": 1.0,
+    "text": "You Can Run Al Models / mmm / NVIDIA H100 GPU / $19,738 / 21 $20,000"
+   },
+   {
+    "t": 2.0,
+    "text": "===\u2014\u2014=: / eo \u2014 / to run / \u2014\u2014: S553"
+   },
+   {
+    "t": 3.5,
+    "text": "Owen / by Alibaba / by DeepSeek / DeepSeek / Gemma / by Google / Nemotron / by NVIDIA / anymore"
+   }
+  ],
+  "transcript": "You don't need a $20,000 computer to run high quality free AI models anymore. Cause you can now run 35 billion parameter models like Quinn on your normal laptop with just 16 gigabytes of RAM. This is Magnitude and it's an open source project that's already crossed 9,000 stars on GitHub. See normally if a model doesn't fit in your memory, it just won't run. But Magnitude splits the model across your graphics card, your memory and your SSD. So it'll fit anyway. And it doesn't even freeze your laptop cause it only loads the 5% of the model that it needs for every word. It even checks your laptop first and ranks every model by speed, intelligence and how much memory it needs. So you guys will get the best model for your device. Plus one click connects it to cloud code, codecs and client. So your coding agents can run on your own models. If you want the link to set it up, just comment local down below and I'll send it to you directly.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 1.74,
+    "text": "You don't need a $20,000 computer"
+   },
+   {
+    "start": 1.74,
+    "end": 4.08,
+    "text": "to run high quality free AI models anymore."
+   },
+   {
+    "start": 4.08,
+    "end": 6.54,
+    "text": "Cause you can now run 35 billion parameter models"
+   },
+   {
+    "start": 6.54,
+    "end": 8.24,
+    "text": "like Quinn on your normal laptop"
+   },
+   {
+    "start": 8.24,
+    "end": 9.84,
+    "text": "with just 16 gigabytes of RAM."
+   },
+   {
+    "start": 9.84,
+    "end": 12.0,
+    "text": "This is Magnitude and it's an open source project"
+   },
+   {
+    "start": 12.0,
+    "end": 14.16,
+    "text": "that's already crossed 9,000 stars on GitHub."
+   },
+   {
+    "start": 14.16,
+    "end": 16.0,
+    "text": "See normally if a model doesn't fit in your memory,"
+   },
+   {
+    "start": 16.0,
+    "end": 16.84,
+    "text": "it just won't run."
+   },
+   {
+    "start": 16.84,
+    "end": 19.48,
+    "text": "But Magnitude splits the model across your graphics card,"
+   },
+   {
+    "start": 19.48,
+    "end": 20.88,
+    "text": "your memory and your SSD."
+   },
+   {
+    "start": 20.88,
+    "end": 21.8,
+    "text": "So it'll fit anyway."
+   },
+   {
+    "start": 21.8,
+    "end": 23.16,
+    "text": "And it doesn't even freeze your laptop"
+   },
+   {
+    "start": 23.16,
+    "end": 25.06,
+    "text": "cause it only loads the 5% of the model"
+   },
+   {
+    "start": 25.06,
+    "end": 26.36,
+    "text": "that it needs for every word."
+   },
+   {
+    "start": 26.36,
+    "end": 27.84,
+    "text": "It even checks your laptop first"
+   },
+   {
+    "start": 27.84,
+    "end": 29.92,
+    "text": "and ranks every model by speed, intelligence"
+   },
+   {
+    "start": 30.0,
+    "end": 30.96,
+    "text": "and how much memory it needs."
+   },
+   {
+    "start": 30.96,
+    "end": 32.88,
+    "text": "So you guys will get the best model for your device."
+   },
+   {
+    "start": 32.88,
+    "end": 34.76,
+    "text": "Plus one click connects it to cloud code,"
+   },
+   {
+    "start": 34.76,
+    "end": 35.76,
+    "text": "codecs and client."
+   },
+   {
+    "start": 35.76,
+    "end": 37.76,
+    "text": "So your coding agents can run on your own models."
+   },
+   {
+    "start": 37.76,
+    "end": 38.96,
+    "text": "If you want the link to set it up,"
+   },
+   {
+    "start": 38.96,
+    "end": 40.24,
+    "text": "just comment local down below"
+   },
+   {
+    "start": 40.24,
+    "end": 41.84,
+    "text": "and I'll send it to you directly."
+   }
+  ],
+  "transcribed_at": "2026-12-11T03:00:07.029228+00:00"
+ },
+ "DgxDZb2BAJT": {
+  "url": "https://www.instagram.com/p/DgxDZb2BAJT/",
+  "owner": "build.with.alan",
+  "group": "Face + screen explainers",
+  "views": 3933,
+  "score": 2.12,
+  "duration": 55,
+  "hook_spoken": "China just built an invisibility cloak. Not CGI, not a movie, actual fabric that makes you disappear.",
+  "hook_onscreen": "aac ee / av ae / amy *,} / \\ : / ae | / eae / wee / a i\u00bb, / aye / 3 ee / Va Bas / : < / PAD oo / Sak) Be / ~ At / git as / ee ate / #9 Se / China / \u00a2 &",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "aac ee / av ae / amy *,} / \\ : / ae | / eae / wee / a i\u00bb, / aye / 3 ee / Va Bas / : < / PAD oo / Sak) Be / ~ At / git as / ee ate / #9 Se / China / \u00a2 &"
+   },
+   {
+    "t": 1.0,
+    "text": "7, yy / dey / > iv t / aye / \\VV / fA: / pon atl | eX / ANG / Pes / ANOS / just made invisibility real / -_\u2014\u2014 >"
+   },
+   {
+    "t": 2.0,
+    "text": "\u201con / rey / 7 > / Rs. / ro i! a / f x / 1 Be. / y eh, oe / \\ my / Te N / ett ah / eft. t / Welnen / : a Wai / just made invisibility real / cloak. / \u00e9\u00a2 a"
+   },
+   {
+    "t": 3.5,
+    "text": "ny,"
+   }
+  ],
+  "transcript": "China just built an invisibility cloak. Not CGI, not a movie, actual fabric that makes you disappear. A scientist named Chu Jun-Hao walked on stage. Two guys held up a thin sheet in front of his legs, and his legs gone. Straight into the background. The clip blew up everywhere. But here's the part everyone missed. That's the toy version. The real breakthrough came from Zhejiang University, an AI-powered cloak built for drones. It uses meta-materials that bend light and radar around the object. And here's the smart part. An onboard neural network reads the environment in real time and retunes the surface to match air, land, or sea. In testing, cloak drones blended in at 90%. A normal drone, 45. So the magic was never the fabric. It's the AI deciding, frame by frame, how to vanish. Harry Potter had a cloak. China gave theirs a brain. If you want the full story on this, comment cloak and I'll send it straight to your DMs.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 6.16,
+    "text": "China just built an invisibility cloak. Not CGI, not a movie, actual fabric that makes you disappear."
+   },
+   {
+    "start": 6.16,
+    "end": 9.04,
+    "text": "A scientist named Chu Jun-Hao walked on stage."
+   },
+   {
+    "start": 9.04,
+    "end": 13.2,
+    "text": "Two guys held up a thin sheet in front of his legs, and his legs gone."
+   },
+   {
+    "start": 13.2,
+    "end": 16.16,
+    "text": "Straight into the background. The clip blew up everywhere."
+   },
+   {
+    "start": 16.16,
+    "end": 19.12,
+    "text": "But here's the part everyone missed. That's the toy version."
+   },
+   {
+    "start": 19.12,
+    "end": 24.32,
+    "text": "The real breakthrough came from Zhejiang University, an AI-powered cloak built for drones."
+   },
+   {
+    "start": 24.32,
+    "end": 28.32,
+    "text": "It uses meta-materials that bend light and radar around the object."
+   },
+   {
+    "start": 28.32,
+    "end": 33.28,
+    "text": "And here's the smart part. An onboard neural network reads the environment in real time"
+   },
+   {
+    "start": 33.28,
+    "end": 36.8,
+    "text": "and retunes the surface to match air, land, or sea."
+   },
+   {
+    "start": 36.8,
+    "end": 41.92,
+    "text": "In testing, cloak drones blended in at 90%. A normal drone, 45."
+   },
+   {
+    "start": 41.92,
+    "end": 47.04,
+    "text": "So the magic was never the fabric. It's the AI deciding, frame by frame, how to vanish."
+   },
+   {
+    "start": 47.04,
+    "end": 50.0,
+    "text": "Harry Potter had a cloak. China gave theirs a brain."
+   },
+   {
+    "start": 50.0,
+    "end": 54.32,
+    "text": "If you want the full story on this, comment cloak and I'll send it straight to your DMs."
+   }
+  ],
+  "transcribed_at": "2026-12-11T03:00:07.029228+00:00"
+ },
+ "DguuVWKReOx": {
+  "url": "https://www.instagram.com/p/DguuVWKReOx/",
+  "owner": "tessa.fairbrook",
+  "group": "Face + screen explainers",
+  "views": 4749,
+  "score": 2.11,
+  "duration": 64,
+  "hook_spoken": "Don't throw away your old Android phone. Turn it into a control panel for your computer.",
+  "hook_onscreen": "Developers use this / to 10x their workflow",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Developers use this / to 10x their workflow"
+   },
+   {
+    "t": 1.0,
+    "text": "cea / \u201c\u2014t / *-= / Developers use this / 10x Libya workflow"
+   },
+   {
+    "t": 2.0,
+    "text": "Developers use th / to 10x ener workflow"
+   },
+   {
+    "t": 3.5,
+    "text": "Developers use this / to 10x their workflow / WwW / ' iy"
+   }
+  ],
+  "transcript": "Don't throw away your old Android phone. Turn it into a control panel for your computer. It's called Phonebox, a free GitHub project with over 9,000 stars. It turns your old phone into a second control screen with over 120 widgets and 30 ready-made pages. You get shortcut keys, focus timers, your calendar, music, and even controls for your heaviest apps. I've created a step-by-step access guide. Grab it from the link in the caption. Now, let's get back to the topic. Imagine Claude code running a long task while you are doing something. When it's done, your phone buzzes. And when Claude asks for permission, you can simply tap Allow or Deny right from your phone. You can even check how much of your Claude limit is left and when it resets. It works on Windows, Mac, and Linux with Android 5 or newer. To set it up, just install the desktop helper from GitHub and connect your Android phone through USB or Wi-Fi, and you are all set. So dig out that old phone, follow me, and comment Phone. I'll send you the link.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.56,
+    "text": "Don't throw away your old Android phone."
+   },
+   {
+    "start": 2.56,
+    "end": 5.04,
+    "text": "Turn it into a control panel for your computer."
+   },
+   {
+    "start": 5.04,
+    "end": 10.16,
+    "text": "It's called Phonebox, a free GitHub project with over 9,000 stars."
+   },
+   {
+    "start": 10.16,
+    "end": 13.12,
+    "text": "It turns your old phone into a second control screen"
+   },
+   {
+    "start": 13.12,
+    "end": 17.08,
+    "text": "with over 120 widgets and 30 ready-made pages."
+   },
+   {
+    "start": 17.08,
+    "end": 21.04,
+    "text": "You get shortcut keys, focus timers, your calendar, music,"
+   },
+   {
+    "start": 21.04,
+    "end": 23.56,
+    "text": "and even controls for your heaviest apps."
+   },
+   {
+    "start": 23.56,
+    "end": 26.16,
+    "text": "I've created a step-by-step access guide."
+   },
+   {
+    "start": 26.16,
+    "end": 27.92,
+    "text": "Grab it from the link in the caption."
+   },
+   {
+    "start": 27.92,
+    "end": 30.16,
+    "text": "Now, let's get back to the topic."
+   },
+   {
+    "start": 30.16,
+    "end": 32.56,
+    "text": "Imagine Claude code running a long task"
+   },
+   {
+    "start": 32.56,
+    "end": 34.2,
+    "text": "while you are doing something."
+   },
+   {
+    "start": 34.2,
+    "end": 36.52,
+    "text": "When it's done, your phone buzzes."
+   },
+   {
+    "start": 36.52,
+    "end": 38.28,
+    "text": "And when Claude asks for permission,"
+   },
+   {
+    "start": 38.28,
+    "end": 41.96,
+    "text": "you can simply tap Allow or Deny right from your phone."
+   },
+   {
+    "start": 41.96,
+    "end": 43.92,
+    "text": "You can even check how much of your Claude limit"
+   },
+   {
+    "start": 43.92,
+    "end": 46.04,
+    "text": "is left and when it resets."
+   },
+   {
+    "start": 46.04,
+    "end": 50.56,
+    "text": "It works on Windows, Mac, and Linux with Android 5 or newer."
+   },
+   {
+    "start": 50.56,
+    "end": 53.96,
+    "text": "To set it up, just install the desktop helper from GitHub"
+   },
+   {
+    "start": 53.96,
+    "end": 57.04,
+    "text": "and connect your Android phone through USB or Wi-Fi,"
+   },
+   {
+    "start": 57.04,
+    "end": 58.48,
+    "text": "and you are all set."
+   },
+   {
+    "start": 58.48,
+    "end": 62.36,
+    "text": "So dig out that old phone, follow me, and comment Phone."
+   },
+   {
+    "start": 62.36,
+    "end": 63.52,
+    "text": "I'll send you the link."
+   }
+  ],
+  "transcribed_at": "2026-12-11T03:00:07.029228+00:00"
  }
 }

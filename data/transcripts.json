@@ -14662,5 +14662,752 @@
    }
   ],
   "transcribed_at": "2026-12-11T03:00:07.029228+00:00"
+ },
+ "DgysXjqAazw": {
+  "url": "https://www.instagram.com/p/DgysXjqAazw/",
+  "owner": "chase.h.ai",
+  "group": "Face + screen explainers",
+  "views": 21110,
+  "score": 2.87,
+  "duration": 179,
+  "hook_spoken": "And Thropic put out a really good article yesterday explaining all the ways you're making Claude code worse.",
+  "hook_onscreen": "Follow steps 1 to 26 exactly. / Use only these 3 tools. Nothing else. / ALWAYS use sub-agents for every task. / Never use tables. / Review every step before moving on. / Double-check your work. / Think step by step. / CRITICAL: this is IMPORTANT. You MUST... / Be brief. Save tokens. / Token budget: 6,000. / PUT OUT",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Follow steps 1 to 26 exactly. / Use only these 3 tools. Nothing else. / ALWAYS use sub-agents for every task. / Never use tables. / Review every step before moving on. / Double-check your work. / Think step by step. / CRITICAL: this is IMPORTANT. You MUST... / Be brief. Save tokens. / Token budget: 6,000. / PUT OUT"
+   },
+   {
+    "t": 1.0,
+    "text": "Use only these 3 tools. Nothing else. / ALWAYS use sub-agents for every task. / Never use tables. / Review every step before moving on. / Double-check your work. / Think step by step. / CRITICAL: this is IMPORTANT. You MUST... / Be brief. Save tokens. / Token budget: 6,000. / A REALLY GOOD"
+   },
+   {
+    "t": 2.0,
+    "text": "tt te te rein / Never use tables. / Review every step before moving on. / Double-check your work. / Think step by step. / CRITICAL: this is IMPORTANT. You MUST... / Be brief. Save tokens. / Token budget: 6,000. / ARTICLE YESTERDAY | / I 5.aGs,"
+   },
+   {
+    "t": 3.5,
+    "text": "eet / ers / Think step by step. / 038 / CRITICAL: this is IMPORTANT. You MUST / Be brief. Save tokens. / Token budget: 6,000. / WAYS YOU'RE MAKING"
+   }
+  ],
+  "transcript": "And Thropic put out a really good article yesterday explaining all the ways you're making Claude code worse. And chances are you're doing many of these things without actually realizing it. The main takeaway is that these modern models just work way differently than their predecessors. And I'm talking just like six months in the past. So I'm gonna run through all 10 things you're doing wrong really quickly so you can make some changes. Now the first problem you're doing is you're scripting every single step. You're telling Claude exactly how to work all the way from step A to Z. You don't need to do that. Instead, you just need to give Claude a goal of what write looks like. You can kind of see this play out with the system prompt. Claude recently cut out 80% of its own system prompt with no drop in performance. The second issue is that you're giving Claude narrow tools that give Claude a ceiling of what it's able to accomplish. A great example is when an anthropic formalized Fermat's last theorem. And they did this twice. The first time they used Fable 5.1 and they gave it very narrow tools like Prove to Me that helped it figure out how to keep track of everything that was going on. Because it's using over a thousand agents to complete this proof. But when they came back later with a more powerful model, Fable 5.2, they didn't give it narrow tools. They give it the exact opposite. They just handed it Git and SQL and told it what they were trying to do. When it was given room to operate Fable 5.2, completed the theorem, but it did it way more quickly and at a lower cost. Problem number three is you're forcing sub-agents. You don't need to tell Claude that it needs to use sub-agents. It can figure it out on its own. In this test when Claude was forced to use sub-agents, it raised the cost by 55% with no performance increase. Issue number four is rules without a reason. Chances are you have a lot of rules inside of your Claude.md that made sense back in the days of Opus 4.6. But now in the days of Opus 5.5 and certainly with Fable, you don't need to be so prescriptive with what it needs to do. Problem number five is that you're adding a reviewer to every step of the process. You aren't just reviewing the end result, you're reviewing every step it takes. When anthropic tested this, adding a reviewer to every single step raised cost by 89% with no performance increase. Issue number six, you're telling Claude to double check its work. You don't need to say that, it already does it on its own. If you tell Claude to do something like that, again, they tested this, cost increased by 23%, no performance increase. Same goes for problem number seven, telling it to think step by step. You do not need to do this. Claude already does this on his own. This isn't the days of Opus 4.5. Problem number eight, you're giving it severity tagging, like important, critical, must do. You do not need to do these things. This is not gonna change its effort. It's only going to increase the cost. If you wanna change how hard Claude works on something, that's what the effort setting is for. Problem number nine, you're not telling Claude its resources. If you don't tell Claude how much time it has to work on something, or usage, or tokens, it's gonna tend to be more conservative. Problem number 10 is when you are giving it a budget, it's just too small. Look at this, one instance of Claude had a 6K token budget, the next had a 40K token budget, and you can see the difference in performance. So if you are gonna give Claude some sort of token budget, make sure it makes sense for the task at hand. Now, look, the anthropic has given us a solution to all these things. If you use this command slash doctor prompt audit, it will go through your entire Claude code setup and give you a report on what you need to modernize.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.2,
+    "text": "And Thropic put out a really good article yesterday"
+   },
+   {
+    "start": 2.2,
+    "end": 5.52,
+    "text": "explaining all the ways you're making Claude code worse."
+   },
+   {
+    "start": 5.52,
+    "end": 7.88,
+    "text": "And chances are you're doing many of these things"
+   },
+   {
+    "start": 7.88,
+    "end": 9.24,
+    "text": "without actually realizing it."
+   },
+   {
+    "start": 9.24,
+    "end": 11.52,
+    "text": "The main takeaway is that these modern models"
+   },
+   {
+    "start": 11.52,
+    "end": 13.44,
+    "text": "just work way differently than their predecessors."
+   },
+   {
+    "start": 13.44,
+    "end": 15.56,
+    "text": "And I'm talking just like six months in the past."
+   },
+   {
+    "start": 15.56,
+    "end": 17.48,
+    "text": "So I'm gonna run through all 10 things"
+   },
+   {
+    "start": 17.48,
+    "end": 19.48,
+    "text": "you're doing wrong really quickly"
+   },
+   {
+    "start": 19.48,
+    "end": 21.04,
+    "text": "so you can make some changes."
+   },
+   {
+    "start": 21.04,
+    "end": 21.96,
+    "text": "Now the first problem you're doing"
+   },
+   {
+    "start": 21.96,
+    "end": 23.64,
+    "text": "is you're scripting every single step."
+   },
+   {
+    "start": 23.64,
+    "end": 25.64,
+    "text": "You're telling Claude exactly how to work"
+   },
+   {
+    "start": 25.64,
+    "end": 27.4,
+    "text": "all the way from step A to Z."
+   },
+   {
+    "start": 27.4,
+    "end": 28.32,
+    "text": "You don't need to do that."
+   },
+   {
+    "start": 28.32,
+    "end": 29.4,
+    "text": "Instead, you just need to give Claude"
+   },
+   {
+    "start": 29.4,
+    "end": 31.68,
+    "text": "a goal of what write looks like."
+   },
+   {
+    "start": 31.68,
+    "end": 34.08,
+    "text": "You can kind of see this play out with the system prompt."
+   },
+   {
+    "start": 34.08,
+    "end": 37.96,
+    "text": "Claude recently cut out 80% of its own system prompt"
+   },
+   {
+    "start": 37.96,
+    "end": 39.48,
+    "text": "with no drop in performance."
+   },
+   {
+    "start": 39.48,
+    "end": 41.9,
+    "text": "The second issue is that you're giving Claude narrow tools"
+   },
+   {
+    "start": 41.9,
+    "end": 45.0,
+    "text": "that give Claude a ceiling of what it's able to accomplish."
+   },
+   {
+    "start": 45.0,
+    "end": 45.88,
+    "text": "A great example is when"
+   },
+   {
+    "start": 45.88,
+    "end": 48.92,
+    "text": "an anthropic formalized Fermat's last theorem."
+   },
+   {
+    "start": 48.92,
+    "end": 49.9,
+    "text": "And they did this twice."
+   },
+   {
+    "start": 49.9,
+    "end": 51.8,
+    "text": "The first time they used Fable 5.1"
+   },
+   {
+    "start": 51.8,
+    "end": 54.16,
+    "text": "and they gave it very narrow tools like Prove to Me"
+   },
+   {
+    "start": 54.16,
+    "end": 56.76,
+    "text": "that helped it figure out how to keep track"
+   },
+   {
+    "start": 56.76,
+    "end": 57.88,
+    "text": "of everything that was going on."
+   },
+   {
+    "start": 57.88,
+    "end": 59.4,
+    "text": "Because it's using over a thousand agents"
+   },
+   {
+    "start": 59.4,
+    "end": 60.36,
+    "text": "to complete this proof."
+   },
+   {
+    "start": 60.36,
+    "end": 62.68,
+    "text": "But when they came back later with a more powerful model,"
+   },
+   {
+    "start": 62.68,
+    "end": 65.08,
+    "text": "Fable 5.2, they didn't give it narrow tools."
+   },
+   {
+    "start": 65.08,
+    "end": 66.04,
+    "text": "They give it the exact opposite."
+   },
+   {
+    "start": 66.04,
+    "end": 68.28,
+    "text": "They just handed it Git and SQL"
+   },
+   {
+    "start": 68.28,
+    "end": 69.92,
+    "text": "and told it what they were trying to do."
+   },
+   {
+    "start": 69.92,
+    "end": 72.04,
+    "text": "When it was given room to operate Fable 5.2,"
+   },
+   {
+    "start": 72.04,
+    "end": 73.56,
+    "text": "completed the theorem,"
+   },
+   {
+    "start": 73.56,
+    "end": 76.76,
+    "text": "but it did it way more quickly and at a lower cost."
+   },
+   {
+    "start": 76.76,
+    "end": 78.44,
+    "text": "Problem number three is you're forcing sub-agents."
+   },
+   {
+    "start": 78.44,
+    "end": 79.64,
+    "text": "You don't need to tell Claude"
+   },
+   {
+    "start": 79.64,
+    "end": 80.92,
+    "text": "that it needs to use sub-agents."
+   },
+   {
+    "start": 80.92,
+    "end": 82.16,
+    "text": "It can figure it out on its own."
+   },
+   {
+    "start": 82.16,
+    "end": 84.52,
+    "text": "In this test when Claude was forced to use sub-agents,"
+   },
+   {
+    "start": 84.52,
+    "end": 87.8,
+    "text": "it raised the cost by 55% with no performance increase."
+   },
+   {
+    "start": 87.8,
+    "end": 90.2,
+    "text": "Issue number four is rules without a reason."
+   },
+   {
+    "start": 90.2,
+    "end": 92.08,
+    "text": "Chances are you have a lot of rules"
+   },
+   {
+    "start": 92.08,
+    "end": 93.84,
+    "text": "inside of your Claude.md that made sense"
+   },
+   {
+    "start": 93.84,
+    "end": 95.76,
+    "text": "back in the days of Opus 4.6."
+   },
+   {
+    "start": 95.76,
+    "end": 98.52,
+    "text": "But now in the days of Opus 5.5 and certainly with Fable,"
+   },
+   {
+    "start": 98.52,
+    "end": 100.68,
+    "text": "you don't need to be so prescriptive"
+   },
+   {
+    "start": 100.68,
+    "end": 102.16,
+    "text": "with what it needs to do."
+   },
+   {
+    "start": 102.16,
+    "end": 104.16,
+    "text": "Problem number five is that you're adding a reviewer"
+   },
+   {
+    "start": 104.16,
+    "end": 105.56,
+    "text": "to every step of the process."
+   },
+   {
+    "start": 105.56,
+    "end": 107.08,
+    "text": "You aren't just reviewing the end result,"
+   },
+   {
+    "start": 107.08,
+    "end": 108.56,
+    "text": "you're reviewing every step it takes."
+   },
+   {
+    "start": 108.56,
+    "end": 109.92,
+    "text": "When anthropic tested this,"
+   },
+   {
+    "start": 109.92,
+    "end": 111.52,
+    "text": "adding a reviewer to every single step"
+   },
+   {
+    "start": 111.52,
+    "end": 114.8,
+    "text": "raised cost by 89% with no performance increase."
+   },
+   {
+    "start": 114.8,
+    "end": 116.08,
+    "text": "Issue number six, you're telling Claude"
+   },
+   {
+    "start": 116.08,
+    "end": 117.36,
+    "text": "to double check its work."
+   },
+   {
+    "start": 117.36,
+    "end": 119.24,
+    "text": "You don't need to say that, it already does it on its own."
+   },
+   {
+    "start": 119.24,
+    "end": 121.16,
+    "text": "If you tell Claude to do something like that,"
+   },
+   {
+    "start": 121.16,
+    "end": 124.56,
+    "text": "again, they tested this, cost increased by 23%,"
+   },
+   {
+    "start": 124.56,
+    "end": 125.76,
+    "text": "no performance increase."
+   },
+   {
+    "start": 125.76,
+    "end": 127.12,
+    "text": "Same goes for problem number seven,"
+   },
+   {
+    "start": 127.12,
+    "end": 129.04,
+    "text": "telling it to think step by step."
+   },
+   {
+    "start": 129.04,
+    "end": 130.68,
+    "text": "You do not need to do this."
+   },
+   {
+    "start": 130.68,
+    "end": 132.24,
+    "text": "Claude already does this on his own."
+   },
+   {
+    "start": 132.24,
+    "end": 133.88,
+    "text": "This isn't the days of Opus 4.5."
+   },
+   {
+    "start": 133.88,
+    "end": 135.98,
+    "text": "Problem number eight, you're giving it severity tagging,"
+   },
+   {
+    "start": 135.98,
+    "end": 138.22,
+    "text": "like important, critical, must do."
+   },
+   {
+    "start": 138.22,
+    "end": 139.52,
+    "text": "You do not need to do these things."
+   },
+   {
+    "start": 139.52,
+    "end": 141.0,
+    "text": "This is not gonna change its effort."
+   },
+   {
+    "start": 141.0,
+    "end": 143.08,
+    "text": "It's only going to increase the cost."
+   },
+   {
+    "start": 143.08,
+    "end": 146.02,
+    "text": "If you wanna change how hard Claude works on something,"
+   },
+   {
+    "start": 146.02,
+    "end": 147.46,
+    "text": "that's what the effort setting is for."
+   },
+   {
+    "start": 147.46,
+    "end": 149.1,
+    "text": "Problem number nine, you're not telling Claude"
+   },
+   {
+    "start": 149.1,
+    "end": 150.14,
+    "text": "its resources."
+   },
+   {
+    "start": 150.14,
+    "end": 151.62,
+    "text": "If you don't tell Claude how much time it has"
+   },
+   {
+    "start": 151.62,
+    "end": 153.76,
+    "text": "to work on something, or usage, or tokens,"
+   },
+   {
+    "start": 153.76,
+    "end": 155.26,
+    "text": "it's gonna tend to be more conservative."
+   },
+   {
+    "start": 155.26,
+    "end": 157.26,
+    "text": "Problem number 10 is when you are giving it a budget,"
+   },
+   {
+    "start": 157.26,
+    "end": 158.84,
+    "text": "it's just too small."
+   },
+   {
+    "start": 158.84,
+    "end": 160.46,
+    "text": "Look at this, one instance of Claude"
+   },
+   {
+    "start": 160.46,
+    "end": 163.26,
+    "text": "had a 6K token budget, the next had a 40K token budget,"
+   },
+   {
+    "start": 163.26,
+    "end": 164.9,
+    "text": "and you can see the difference in performance."
+   },
+   {
+    "start": 164.9,
+    "end": 166.26,
+    "text": "So if you are gonna give Claude"
+   },
+   {
+    "start": 166.26,
+    "end": 167.22,
+    "text": "some sort of token budget,"
+   },
+   {
+    "start": 167.22,
+    "end": 169.14,
+    "text": "make sure it makes sense for the task at hand."
+   },
+   {
+    "start": 169.14,
+    "end": 170.9,
+    "text": "Now, look, the anthropic has given us a solution"
+   },
+   {
+    "start": 170.9,
+    "end": 171.74,
+    "text": "to all these things."
+   },
+   {
+    "start": 171.74,
+    "end": 174.42,
+    "text": "If you use this command slash doctor prompt audit,"
+   },
+   {
+    "start": 174.5,
+    "end": 176.38,
+    "text": "it will go through your entire Claude code setup"
+   },
+   {
+    "start": 176.38,
+    "end": 179.02,
+    "text": "and give you a report on what you need to modernize."
+   }
+  ],
+  "transcribed_at": "2026-12-12T03:01:17.496620+00:00"
+ },
+ "DgxytTzKSC6": {
+  "url": "https://www.instagram.com/p/DgxytTzKSC6/",
+  "owner": "jayantcreates.ai",
+  "group": "Claude content creators",
+  "views": 7940,
+  "score": 2.72,
+  "duration": 63,
+  "hook_spoken": "",
+  "hook_onscreen": "Advertising will never be / the same because of Al / <2)",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Advertising will never be / the same because of Al / <2)"
+   },
+   {
+    "t": 1.0,
+    "text": "Advertising will never be / the same because of Al &"
+   },
+   {
+    "t": 2.0,
+    "text": "Advertising will never be / the same because of Al &"
+   },
+   {
+    "t": 3.5,
+    "text": "Advertising will never be / the same because of Al & / ee ~ / in <"
+   }
+  ],
+  "transcript": "Hey! I'm fighting here! Coming through. Julius? How dare you call me Julius? Sorry. Caesar? Imperaton to you! Anyway, I got your delivery. What? I thought it was going to come after the battle. Well, traffic was light, so I got it here fast. Is it with chili oil? Yes. Give me that. Yes! Take your time! Mm-hmm. Wait, you saw the whole reel, didn't you? Brands are paying thousands of dollars to create reels like this. If you want to create reels like these, comment, auto!",
+  "segments": [
+   {
+    "start": 7.18,
+    "end": 9.18,
+    "text": "Hey! I'm fighting here!"
+   },
+   {
+    "start": 9.18,
+    "end": 17.65,
+    "text": "Coming through."
+   },
+   {
+    "start": 17.65,
+    "end": 18.65,
+    "text": "Julius?"
+   },
+   {
+    "start": 18.65,
+    "end": 20.65,
+    "text": "How dare you call me Julius?"
+   },
+   {
+    "start": 21.65,
+    "end": 23.65,
+    "text": "Sorry. Caesar?"
+   },
+   {
+    "start": 23.65,
+    "end": 28.21,
+    "text": "Imperaton to you!"
+   },
+   {
+    "start": 28.21,
+    "end": 30.21,
+    "text": "Anyway, I got your delivery."
+   },
+   {
+    "start": 30.21,
+    "end": 33.21,
+    "text": "What? I thought it was going to come after the battle."
+   },
+   {
+    "start": 33.21,
+    "end": 36.21,
+    "text": "Well, traffic was light, so I got it here fast."
+   },
+   {
+    "start": 36.21,
+    "end": 38.21,
+    "text": "Is it with chili oil?"
+   },
+   {
+    "start": 38.21,
+    "end": 39.21,
+    "text": "Yes."
+   },
+   {
+    "start": 39.21,
+    "end": 45.05,
+    "text": "Give me that."
+   },
+   {
+    "start": 45.05,
+    "end": 48.33,
+    "text": "Yes! Take your time!"
+   },
+   {
+    "start": 49.33,
+    "end": 54.04,
+    "text": "Mm-hmm."
+   },
+   {
+    "start": 54.04,
+    "end": 56.04,
+    "text": "Wait, you saw the whole reel, didn't you?"
+   },
+   {
+    "start": 56.04,
+    "end": 59.04,
+    "text": "Brands are paying thousands of dollars to create reels like this."
+   },
+   {
+    "start": 59.04,
+    "end": 63.04,
+    "text": "If you want to create reels like these, comment, auto!"
+   }
+  ],
+  "transcribed_at": "2026-12-12T03:01:17.496620+00:00"
+ },
+ "Dg0BTANtAo1": {
+  "url": "https://www.instagram.com/p/Dg0BTANtAo1/",
+  "owner": "brainbiteshqq",
+  "group": "Animated explainers",
+  "views": 4790,
+  "score": 2.16,
+  "duration": 28,
+  "hook_spoken": "",
+  "hook_onscreen": "ase a8 / | & os / a as / gee / eas / os t / jaaa@e / se es / s.8 / suae / a 68 / peaae / (Amey # / Leay} / aaf 7 / _88 8) / = =-* s / \u2018Ee / sich & / \\8 Ogi / is. / a Saban usage / ESSION / 95% / it 1",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "ase a8 / | & os / a as / gee / eas / os t / jaaa@e / se es / s.8 / suae / a 68 / peaae / (Amey # / Leay} / aaf 7 / _88 8) / = =-* s / \u2018Ee / sich & / \\8 Ogi / is. / a Saban usage / ESSION / 95% / it 1"
+   },
+   {
+    "t": 1.0,
+    "text": "estar 8 / ear / aes / a os / s 8 / a of / BEB. / eae os / ss. 88 / ' + / esis / seen / jaaae / , you'ke 7 / a | / eee / \u201cwatg5% = / -\u2014s / ve\u2019 Y \u00ab / as 8 / \u2018Ee @ / | om / i@e / se Claude usage / CURRENT SESSION / 95% / CLEA TAA ATTA"
+   },
+   {
+    "t": 2.0,
+    "text": "-\u2014_ / cpaekle: ide, youre mm / * Claude usage / CURRENT SESSION / 95% / Account 1"
+   },
+   {
+    "t": 3.5,
+    "text": "\u2018\\eeta / ||, / Th! / = aad / \u00ae ecount 2 / Claude usage / CURRENT SESSION / 95% / Accoun'"
+   }
+  ],
+  "transcript": "",
+  "segments": [],
+  "transcribed_at": "2026-12-12T03:01:17.496620+00:00"
+ },
+ "DgxbnUYTW7n": {
+  "url": "https://www.instagram.com/p/DgxbnUYTW7n/",
+  "owner": "champmack",
+  "group": "Face + screen explainers",
+  "views": 14080,
+  "score": 2.06,
+  "duration": 41,
+  "hook_spoken": "Claude can now find everyone who engages with your competitors posts.",
+  "hook_onscreen": "Claude Just Changed / Sacial adactia ~~ / 1 \u00ae / wie / lel / Claude can now",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Claude Just Changed / Sacial adactia ~~ / 1 \u00ae / wie / lel / Claude can now"
+   },
+   {
+    "t": 1.0,
+    "text": "Claude Just Changed / Social Media Forever / ( Ga\u00bb / find everyone who / Lae"
+   },
+   {
+    "t": 2.0,
+    "text": "Claude Just Changed / Social Media Forever / \u20ac Ryan Col / f] Reactions / VWikayee! ome=> / Nash / 1,284 ) / @ vty oo ' / Taking custom / = Pull / engages with your"
+   },
+   {
+    "t": 3.5,
+    "text": "Claude Just Changed / Social Media Forever / 1s = / @ o / y Ryan Col / ff] Reactions / LAS / 9.284 / 1,284 ) / =~ \u2019 J / @ R Holly Brooks / Taking custom cake orders for the holidays. / ( By Omar Haddad / =P ull / \u20ac Lucy Hart / Most peonis don't / | \u2014_"
+   }
+  ],
+  "transcript": "Claude can now find everyone who engages with your competitors posts. Most people don't know this, but you can type slash likes into Claude, paste in any competitor's page and get every lead who's engaged with their posts, their name, their job, their company, all the information that you want. And it does this for thousands of people at a time across every post they've made. But here's the insane part. Not only do you get every lead, it cuts anyone who isn't a real buyer and then writes each one, a message about the post they liked to set it up. You run one skill inside Claude and it gives you three, a likes finder, a lead scorer and a message writer. After 3000 hours scaling businesses with Claude, this is the most powerful skill I have for lead gen. Just comment likes and I'll see the skill.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.32,
+    "text": "Claude can now find everyone who engages with your competitors posts."
+   },
+   {
+    "start": 3.36,
+    "end": 6.4,
+    "text": "Most people don't know this, but you can type slash likes into Claude,"
+   },
+   {
+    "start": 6.44,
+    "end": 10.92,
+    "text": "paste in any competitor's page and get every lead who's engaged with their posts,"
+   },
+   {
+    "start": 10.96,
+    "end": 14.52,
+    "text": "their name, their job, their company, all the information that you want."
+   },
+   {
+    "start": 14.6,
+    "end": 18.4,
+    "text": "And it does this for thousands of people at a time across every post they've"
+   },
+   {
+    "start": 18.4,
+    "end": 21.64,
+    "text": "made. But here's the insane part. Not only do you get every lead,"
+   },
+   {
+    "start": 21.68,
+    "end": 25.12,
+    "text": "it cuts anyone who isn't a real buyer and then writes each one,"
+   },
+   {
+    "start": 25.12,
+    "end": 27.68,
+    "text": "a message about the post they liked to set it up."
+   },
+   {
+    "start": 27.76,
+    "end": 30.96,
+    "text": "You run one skill inside Claude and it gives you three, a likes finder,"
+   },
+   {
+    "start": 31.04,
+    "end": 35.84,
+    "text": "a lead scorer and a message writer. After 3000 hours scaling businesses with Claude,"
+   },
+   {
+    "start": 35.96,
+    "end": 38.72,
+    "text": "this is the most powerful skill I have for lead gen."
+   },
+   {
+    "start": 38.76,
+    "end": 40.6,
+    "text": "Just comment likes and I'll see the skill."
+   }
+  ],
+  "transcribed_at": "2026-12-12T03:01:17.496620+00:00"
  }
 }

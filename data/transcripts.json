@@ -1,213 +1,4 @@
 {
- "DgOY-7gCRHp": {
-  "url": "https://www.instagram.com/p/DgOY-7gCRHp/",
-  "owner": "cookin.code",
-  "group": "Claude content creators",
-  "views": 25553,
-  "score": 3.82,
-  "duration": 38,
-  "hook_spoken": "",
-  "hook_onscreen": "This GitHub)",
-  "onscreen": [
-   {
-    "t": 0.3,
-    "text": "This GitHub)"
-   },
-   {
-    "t": 1.0,
-    "text": "making"
-   },
-   {
-    "t": 2.0,
-    "text": "making peop lelaiiniaiade| their / S\u20ac Change your = / O} Max 20x current plan / $200 )mo / 20x more usage than Pro / O Max 5x / 5x more usage than Pro / $100, mo / \u00a9 Pro / $20, mo / ye everyday productivity / $36, mo"
-   },
-   {
-    "t": 3.5,
-    "text": ""
-   }
-  ],
-  "transcript": "",
-  "segments": [],
-  "transcribed_at": "2026-11-27T19:19:10.711456+00:00"
- },
- "DgOPKx1RRm2": {
-  "url": "https://www.instagram.com/p/DgOPKx1RRm2/",
-  "owner": "aiboostlab",
-  "group": "Animated explainers",
-  "views": 909,
-  "score": 3.52,
-  "duration": 44,
-  "hook_spoken": "You're literally burning through your tokens if you're using Claude Opus for everything you do.",
-  "hook_onscreen": "You're burning through / eee / my-app \u2014 claude / Claude Code v2.1.530 / Claude Max / Opus / ~/my-app / > /usage / Settings: / Status / Config / Usage | / Current session / 39% used / Resets 4pm",
-  "onscreen": [
-   {
-    "t": 0.3,
-    "text": "You're burning through / eee / my-app \u2014 claude / Claude Code v2.1.530 / Claude Max / Opus / ~/my-app / > /usage / Settings: / Status / Config / Usage | / Current session / 39% used / Resets 4pm"
-   },
-   {
-    "t": 1.0,
-    "text": "You're burning through / if f / See / \u2018ee / eeo / my-app \u2014 claude / Claude Code v2.1.530 / Claude Max / Opus / ~/my-app / > /usage / Settings: / Status / Config / Usage | / Current session / 49% used / Resets 4pm"
-   },
-   {
-    "t": 2.0,
-    "text": "You' re 2 burn / ng roan / eee / my-app \u2014 claude / Claude Code v2.1.530 / Claude Max / Opus / ~/my-app / > /usage / Settings / Status / Config / Usage | / Current session / 74% used / Resets 4pm"
-   },
-   {
-    "t": 3.5,
-    "text": "You're burning through / your tokens / ee0 / my-app \u2014 claude / ~7my / app / > /usage / Settings: / Status / Config / Usage | / Current session / _\u2014_\u2014\u2014\u2014\u2014\u2014\u2014 Ss) / 97% used / Resets 4pm"
-   }
-  ],
-  "transcript": "You're literally burning through your tokens if you're using Claude Opus for everything you do. Instead, use this official setup from Anthropic that'll cut your usage by 50% or more. All you have to do is run this one command and Claude will start using all of its three models at once depending on the task, where the expensive model does the thinking and the cheaper models do the actual work. So Sonnet will become your main coder, both writing and running the code, and Opus will act as its advisor, only jumping in on the hard parts like writing the plan or fixing an error that keeps coming back or checking the work once it's done. Plus it runs your sub-agents on Haiku to handle the small tasks like searching files and reading web pages. That way Opus only ever has to run on the parts that matter and your limits will last way longer. So if you want the full setup guide, just comment Claude down below and I'll send you the link directly.",
-  "segments": [
-   {
-    "start": 0.0,
-    "end": 1.66,
-    "text": "You're literally burning through your tokens"
-   },
-   {
-    "start": 1.66,
-    "end": 3.78,
-    "text": "if you're using Claude Opus for everything you do."
-   },
-   {
-    "start": 3.78,
-    "end": 6.52,
-    "text": "Instead, use this official setup from Anthropic"
-   },
-   {
-    "start": 6.52,
-    "end": 8.56,
-    "text": "that'll cut your usage by 50% or more."
-   },
-   {
-    "start": 8.56,
-    "end": 10.66,
-    "text": "All you have to do is run this one command"
-   },
-   {
-    "start": 10.66,
-    "end": 12.92,
-    "text": "and Claude will start using all of its three models at once"
-   },
-   {
-    "start": 12.92,
-    "end": 14.16,
-    "text": "depending on the task,"
-   },
-   {
-    "start": 14.16,
-    "end": 16.08,
-    "text": "where the expensive model does the thinking"
-   },
-   {
-    "start": 16.08,
-    "end": 18.14,
-    "text": "and the cheaper models do the actual work."
-   },
-   {
-    "start": 18.14,
-    "end": 19.96,
-    "text": "So Sonnet will become your main coder,"
-   },
-   {
-    "start": 19.96,
-    "end": 21.52,
-    "text": "both writing and running the code,"
-   },
-   {
-    "start": 21.52,
-    "end": 23.32,
-    "text": "and Opus will act as its advisor,"
-   },
-   {
-    "start": 23.32,
-    "end": 26.12,
-    "text": "only jumping in on the hard parts like writing the plan"
-   },
-   {
-    "start": 26.12,
-    "end": 28.2,
-    "text": "or fixing an error that keeps coming back"
-   },
-   {
-    "start": 28.2,
-    "end": 30.04,
-    "text": "or checking the work once it's done."
-   },
-   {
-    "start": 30.04,
-    "end": 31.84,
-    "text": "Plus it runs your sub-agents on Haiku"
-   },
-   {
-    "start": 31.84,
-    "end": 33.68,
-    "text": "to handle the small tasks like searching files"
-   },
-   {
-    "start": 33.68,
-    "end": 34.92,
-    "text": "and reading web pages."
-   },
-   {
-    "start": 34.92,
-    "end": 37.56,
-    "text": "That way Opus only ever has to run on the parts that matter"
-   },
-   {
-    "start": 37.56,
-    "end": 39.2,
-    "text": "and your limits will last way longer."
-   },
-   {
-    "start": 39.2,
-    "end": 40.92,
-    "text": "So if you want the full setup guide,"
-   },
-   {
-    "start": 40.92,
-    "end": 42.44,
-    "text": "just comment Claude down below"
-   },
-   {
-    "start": 42.44,
-    "end": 44.24,
-    "text": "and I'll send you the link directly."
-   }
-  ],
-  "transcribed_at": "2026-11-27T19:19:10.711456+00:00"
- },
- "DgPy3RKhpmF": {
-  "url": "https://www.instagram.com/p/DgPy3RKhpmF/",
-  "owner": "build.with.alan",
-  "group": "Face + screen explainers",
-  "views": 2378,
-  "score": 3.28,
-  "duration": 42,
-  "hook_spoken": "",
-  "hook_onscreen": "_\u2014e -. / ultimate",
-  "onscreen": [
-   {
-    "t": 0.3,
-    "text": "_\u2014e -. / ultimate"
-   },
-   {
-    "t": 1.0,
-    "text": "The ultimate / wav / pent"
-   },
-   {
-    "t": 2.0,
-    "text": "eM. Aye ~ / _ an / Theultimate / Claude Code setup / perfecting"
-   },
-   {
-    "t": 3.5,
-    "text": "yu aWws / laude Code"
-   }
-  ],
-  "transcript": "",
-  "segments": [],
-  "transcribed_at": "2026-11-27T19:19:10.711456+00:00"
- },
  "DgSGz6ByAdQ": {
   "url": "https://www.instagram.com/p/DgSGz6ByAdQ/",
   "owner": "build.with.alan",
@@ -449,245 +240,6 @@
     "start": 45.76,
     "end": 49.12,
     "text": "follow me and comment resume, and I'll send them over to you."
-   }
-  ],
-  "transcribed_at": "2026-11-28T17:54:59.045213+00:00"
- },
- "DgP6f32vdxA": {
-  "url": "https://www.instagram.com/p/DgP6f32vdxA/",
-  "owner": "nick_saraev",
-  "group": "Big AI educators",
-  "views": 318255,
-  "score": 4.36,
-  "duration": 48,
-  "hook_spoken": "These are the 25 best Claude Code plugins on GitHub right now that make your Claude",
-  "hook_onscreen": "25 Claude Code plugins / \u201cPen / T Pen / claude-code-plugin / YW Star / Here are 17,741 public repositories matching this topic... / \u2014\u2014\u2014\u2014 / these are",
-  "onscreen": [
-   {
-    "t": 0.3,
-    "text": "25 Claude Code plugins / \u201cPen / T Pen / claude-code-plugin / YW Star / Here are 17,741 public repositories matching this topic... / \u2014\u2014\u2014\u2014 / these are"
-   },
-   {
-    "t": 1.0,
-    "text": "25 Claude Code plugins / all completely free Jil / Fen / claude-code-plugin / YW Star / Here are 17,741 public repositories matching this topic... / 25 best / rly"
-   },
-   {
-    "t": 2.0,
-    "text": "25 Claude Code plugins / 5 Fri / l Feri / claude-code-plugin / YW Star / Here are 17,741 public repositories matching this topic... / td] / td] / td] / td] / \u2014\u2014=\u2014$\u2014$\u2014\u2014 / \u2018on GitHub / (a -r / = =e / Columbia"
-   },
-   {
-    "t": 3.5,
-    "text": "25 Claude Code plugins / rT yy | / a, & / (f) times"
-   }
-  ],
-  "transcript": "These are the 25 best Claude Code plugins on GitHub right now that make your Claude ten times better and they're all completely free. The first is Ponytail, which optimizes your Claude Code's output, cutting down on usage by over 50% without losing any accuracy at all. The second is Unslop, which turns your ugly, vibe-coded apps into something that looks like real designers made it. The third is Google's Elephant Goldfish model, which stops your AI from writing buggy, sloppy code, and Google's own engineers already use it literally every day. The fourth is Agent Reach, which lets you scrape anything off the internet, even gated platforms like LinkedIn, Instagram, X, and Reddit without paying a cent. And finally, there's Claude Code Setup, which is an official anthropic plugin that scans your entire codebase and recommends the best hooks, skills, sub-agents, and MCP servers that fit your project, and it removes all the rest of the useless stuff. There are 20 more that I couldn't fit in here, so if you guys want the full list, comment Claude down below and I'll send it to you.",
-  "segments": [
-   {
-    "start": 0.0,
-    "end": 3.44,
-    "text": "These are the 25 best Claude Code plugins on GitHub right now that make your Claude"
-   },
-   {
-    "start": 3.44,
-    "end": 5.64,
-    "text": "ten times better and they're all completely free."
-   },
-   {
-    "start": 5.64,
-    "end": 9.18,
-    "text": "The first is Ponytail, which optimizes your Claude Code's output, cutting down on usage"
-   },
-   {
-    "start": 9.18,
-    "end": 12.04,
-    "text": "by over 50% without losing any accuracy at all."
-   },
-   {
-    "start": 12.04,
-    "end": 15.74,
-    "text": "The second is Unslop, which turns your ugly, vibe-coded apps into something that looks"
-   },
-   {
-    "start": 15.74,
-    "end": 17.26,
-    "text": "like real designers made it."
-   },
-   {
-    "start": 17.26,
-    "end": 21.12,
-    "text": "The third is Google's Elephant Goldfish model, which stops your AI from writing buggy,"
-   },
-   {
-    "start": 21.12,
-    "end": 24.74,
-    "text": "sloppy code, and Google's own engineers already use it literally every day."
-   },
-   {
-    "start": 24.74,
-    "end": 28.18,
-    "text": "The fourth is Agent Reach, which lets you scrape anything off the internet, even gated"
-   },
-   {
-    "start": 28.18,
-    "end": 32.3,
-    "text": "platforms like LinkedIn, Instagram, X, and Reddit without paying a cent."
-   },
-   {
-    "start": 32.3,
-    "end": 35.46,
-    "text": "And finally, there's Claude Code Setup, which is an official anthropic plugin that"
-   },
-   {
-    "start": 35.46,
-    "end": 40.14,
-    "text": "scans your entire codebase and recommends the best hooks, skills, sub-agents, and MCP"
-   },
-   {
-    "start": 40.14,
-    "end": 43.46,
-    "text": "servers that fit your project, and it removes all the rest of the useless stuff."
-   },
-   {
-    "start": 43.46,
-    "end": 46.02,
-    "text": "There are 20 more that I couldn't fit in here, so if you guys want the full list,"
-   },
-   {
-    "start": 46.02,
-    "end": 48.14,
-    "text": "comment Claude down below and I'll send it to you."
-   }
-  ],
-  "transcribed_at": "2026-11-28T17:54:59.045213+00:00"
- },
- "DgPXb04pPm-": {
-  "url": "https://www.instagram.com/p/DgPXb04pPm-/",
-  "owner": "jayantcreates.ai",
-  "group": "Claude content creators",
-  "views": 8345,
-  "score": 2.87,
-  "duration": 69,
-  "hook_spoken": "At 6am, the research agent checks the last 30 reels from 10 accounts in your niche.",
-  "hook_onscreen": "STEAL THE EXACT INSTAGRAM CONTENT AGENT / 1 GOT 51,000 FOLLOWERS WITH / Last 30 reels - 10 accounts / Claude Finds What / ences / = Pale) / > 9K / 0 CRACKS: / ic te / b 6k / fae / winder / > 8k / > 6K / Research agent / Reads the last 30 / reels / At 6",
-  "onscreen": [
-   {
-    "t": 0.3,
-    "text": "STEAL THE EXACT INSTAGRAM CONTENT AGENT / 1 GOT 51,000 FOLLOWERS WITH / Last 30 reels - 10 accounts / Claude Finds What / ences / = Pale) / > 9K / 0 CRACKS: / ic te / b 6k / fae / winder / > 8k / > 6K / Research agent / Reads the last 30 / reels / At 6"
-   },
-   {
-    "t": 1.0,
-    "text": "STEAL THE EXACT INSTAGRAM CONTENT AGENT / 1 GOT 51,000 FOLLOWERS WITH / Last 30 reels - 10 accounts / i fe | / Chaude Finds What / > 8K / sree / Palm / > 9K / CRACKS / tae ne / | el / ree : / b 6k / fie / Ban / > 8k / > 5K / Reads the last 30 / Research agent / reels / the research"
-   },
-   {
-    "t": 2.0,
-    "text": "STEAL THE EXACT INSTAGRAM CONTENT AGENT / 1 GOT 51,000 FOLLOWERS WITH / Last 30 reels -10 accounts / (Cade Fins What / rere / ren / Palm. / b> 9oK / CLAUDE CRACKS / ietee / Lacus / Fictis o / tintiowss ros / > 8k / Aan. / Reads the last 30 / osarch agent / reels"
-   },
-   {
-    "t": 3.5,
-    "text": "STEAL THE EXACT INSTAGRAM CONTENT AGENT / 1 GOT 51,000 FOLLOWERS WITH / Last 30 reels -10 accounts / \u2018Chaude Finds What / rae / rreermconein, / Palm / > 9K / Metre / rat / ove CLAUDE CRACKS / ai GAS / Pes / Bae / > 8k / > 5K / Reads the last 30 / as agent / reels / your niche"
-   }
-  ],
-  "transcript": "At 6am, the research agent checks the last 30 reels from 10 accounts in your niche. It finds the outliers, reels that got 10 times more views than that account normally gets. The hook agent writes down how each one starts and saves the best ones in a hook bank. The strategy agent checks your content map and picks a topic that worked for them that you haven't made yet. Claude writes the script using a hook that already won. A second check flags any fact it can't back up and sends it back to rewrite. Then it picks a style, 3D, motion graphics, you talking, or your AI clone. It records the voiceover, draws every frame, and times each caption to the words. A frame check spots a hand with six fingers and redraws it. It picks the best frame for the cover, writes the caption, and gives you the final result to approve. You tap Yes. At 7pm, when your followers are most active, it posts to Instagram, TikTok, and YouTube Shorts. The reply agent answers comments in your voice and DMs the guide to everyone who comments the keyword. Three days later, the analytics agent pulls the views, shares, saves, and follows. If it's a hit, it remakes the video with three new hooks. If it's a flop, it writes down one lesson, like, question hooks beat list hooks for you. That lesson goes back into the content map, so tomorrow's video starts smarter. Then the whole thing starts again. I put every agent, every node, and every AI prompt into one guide. Comment, agent, and I'll send it to you.",
-  "segments": [
-   {
-    "start": 0.0,
-    "end": 3.6,
-    "text": "At 6am, the research agent checks the last 30 reels from 10 accounts in your niche."
-   },
-   {
-    "start": 3.6,
-    "end": 7.92,
-    "text": "It finds the outliers, reels that got 10 times more views than that account normally gets."
-   },
-   {
-    "start": 7.92,
-    "end": 11.52,
-    "text": "The hook agent writes down how each one starts and saves the best ones in a hook bank."
-   },
-   {
-    "start": 11.52,
-    "end": 15.52,
-    "text": "The strategy agent checks your content map and picks a topic that worked for them that you haven't made yet."
-   },
-   {
-    "start": 15.52,
-    "end": 18.2,
-    "text": "Claude writes the script using a hook that already won."
-   },
-   {
-    "start": 18.2,
-    "end": 21.44,
-    "text": "A second check flags any fact it can't back up and sends it back to rewrite."
-   },
-   {
-    "start": 21.44,
-    "end": 25.68,
-    "text": "Then it picks a style, 3D, motion graphics, you talking, or your AI clone."
-   },
-   {
-    "start": 25.68,
-    "end": 29.6,
-    "text": "It records the voiceover, draws every frame, and times each caption to the words."
-   },
-   {
-    "start": 29.6,
-    "end": 32.8,
-    "text": "A frame check spots a hand with six fingers and redraws it."
-   },
-   {
-    "start": 32.8,
-    "end": 37.04,
-    "text": "It picks the best frame for the cover, writes the caption, and gives you the final result to approve."
-   },
-   {
-    "start": 37.04,
-    "end": 38.16,
-    "text": "You tap Yes."
-   },
-   {
-    "start": 38.16,
-    "end": 42.88,
-    "text": "At 7pm, when your followers are most active, it posts to Instagram, TikTok, and YouTube Shorts."
-   },
-   {
-    "start": 42.88,
-    "end": 47.28,
-    "text": "The reply agent answers comments in your voice and DMs the guide to everyone who comments the keyword."
-   },
-   {
-    "start": 47.28,
-    "end": 51.44,
-    "text": "Three days later, the analytics agent pulls the views, shares, saves, and follows."
-   },
-   {
-    "start": 51.44,
-    "end": 54.24,
-    "text": "If it's a hit, it remakes the video with three new hooks."
-   },
-   {
-    "start": 54.24,
-    "end": 58.16,
-    "text": "If it's a flop, it writes down one lesson, like, question hooks beat list hooks for you."
-   },
-   {
-    "start": 58.16,
-    "end": 61.6,
-    "text": "That lesson goes back into the content map, so tomorrow's video starts smarter."
-   },
-   {
-    "start": 61.6,
-    "end": 63.04,
-    "text": "Then the whole thing starts again."
-   },
-   {
-    "start": 63.04,
-    "end": 66.64,
-    "text": "I put every agent, every node, and every AI prompt into one guide."
-   },
-   {
-    "start": 66.64,
-    "end": 68.96,
-    "text": "Comment, agent, and I'll send it to you."
    }
   ],
   "transcribed_at": "2026-11-28T17:54:59.045213+00:00"
@@ -1071,37 +623,6 @@
     "text": "comment setup."
    }
   ],
-  "transcribed_at": "2026-11-29T18:27:16.116171+00:00"
- },
- "DgP5Ma_hwGf": {
-  "url": "https://www.instagram.com/p/DgP5Ma_hwGf/",
-  "owner": "champmack",
-  "group": "Face + screen explainers",
-  "views": 16007,
-  "score": 2.34,
-  "duration": 42,
-  "hook_spoken": "",
-  "hook_onscreen": "Claude Just Killed / Zoom Meeti / - @ Xx / Ls Recording | / \u00a5 sam / r i Aj / - \u2014- / 0:48 / 32:08 / Stop Video Participants / Share Record \u2014_ Reactions / Claude can now / pas",
-  "onscreen": [
-   {
-    "t": 0.3,
-    "text": "Claude Just Killed / Zoom Meeti / - @ Xx / Ls Recording | / \u00a5 sam / r i Aj / - \u2014- / 0:48 / 32:08 / Stop Video Participants / Share Record \u2014_ Reactions / Claude can now / pas"
-   },
-   {
-    "t": 1.0,
-    "text": "Claude Just Killed / Sales Coaches / Zoom Meeting / - Oo x / \u20ac = AG 7 / il, / -* \u2018Sam Haddad / oF pe / == Wi / Stop Video Participants Chat Share Record Reaction: / watch your sales / Vy he / a |"
-   },
-   {
-    "t": 2.0,
-    "text": "Claude Just Killed / Zoom Meeti / Sales Coaches / On i / \u2018Sam Haddad / | =e / \\iA / - \u2014_\u2014 / 02 / 32:08 / Mute Stop Video Participants Chat / Record Reactions / > | Sales call Dan Whitfield / Lost: $O | / calls and tell"
-   },
-   {
-    "t": 3.5,
-    "text": "Claude Just Killed / Sales Coaches / Zoom Meeti / = {e) > / BB View / \u2018SamHaddad | Y / Dan Whitfield / 23:28 / 32:08 / Mute / Stop Video Participants Chat / iva] / Share Record Reaction: / c.)) / > | Sales call Dan Whitfield / Lost: -$4,600 / Anita / -$1,200 -$3,400 / Objection / Mistake / you're losing deals."
-   }
-  ],
-  "transcript": "",
-  "segments": [],
   "transcribed_at": "2026-11-29T18:27:16.116171+00:00"
  },
  "DgVQuZyO4Ep": {
@@ -18830,5 +18351,525 @@
    }
   ],
   "transcribed_at": "2026-12-28T20:32:26.496071+00:00"
+ },
+ "Dhd2o2qv9ws": {
+  "url": "https://www.instagram.com/p/Dhd2o2qv9ws/",
+  "owner": "chase.h.ai",
+  "group": "Face + screen explainers",
+  "views": 43341,
+  "score": 4.9,
+  "duration": 29,
+  "hook_spoken": "Stop telling Claude to just make your games look better. If you want outputs that look like this,",
+  "hook_onscreen": "Stop telling|Claude / \u201cmaketibettera / > =",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "Stop telling|Claude / \u201cmaketibettera / > ="
+   },
+   {
+    "t": 1.0,
+    "text": "stop Mme Claude) / Vy* / \u201cmakeli"
+   },
+   {
+    "t": 2.0,
+    "text": "Stop telling/Claude / \u201cmakejitibettera / wy? / \u201d A"
+   },
+   {
+    "t": 3.5,
+    "text": "ity you want itto) / look likesthis / \u2014 /~ / .-@:"
+   }
+  ],
+  "transcript": "Stop telling Claude to just make your games look better. If you want outputs that look like this, you need to use some specific keywords. And here's a few that you can use. Add an HDRI Skybox. Add PBR Textures. Add Normal Mapping. Add Instance Grass. Add Soft Shadows. Add Planar Reflections. Add Volumetric Fog. Add GPU Particles. Add Per Object Motion Blur. Add HDR Bloom. Add Aces Tone Mapping. Now if you want even more keywords in the prompt to use them to their full potential, just check the description below.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.76,
+    "text": "Stop telling Claude to just make your games look better."
+   },
+   {
+    "start": 2.76,
+    "end": 4.56,
+    "text": "If you want outputs that look like this,"
+   },
+   {
+    "start": 4.56,
+    "end": 6.52,
+    "text": "you need to use some specific keywords."
+   },
+   {
+    "start": 6.52,
+    "end": 8.36,
+    "text": "And here's a few that you can use."
+   },
+   {
+    "start": 8.36,
+    "end": 10.12,
+    "text": "Add an HDRI Skybox."
+   },
+   {
+    "start": 10.12,
+    "end": 11.52,
+    "text": "Add PBR Textures."
+   },
+   {
+    "start": 11.52,
+    "end": 12.56,
+    "text": "Add Normal Mapping."
+   },
+   {
+    "start": 12.56,
+    "end": 14.04,
+    "text": "Add Instance Grass."
+   },
+   {
+    "start": 14.04,
+    "end": 15.24,
+    "text": "Add Soft Shadows."
+   },
+   {
+    "start": 15.24,
+    "end": 16.72,
+    "text": "Add Planar Reflections."
+   },
+   {
+    "start": 16.72,
+    "end": 18.08,
+    "text": "Add Volumetric Fog."
+   },
+   {
+    "start": 18.08,
+    "end": 19.44,
+    "text": "Add GPU Particles."
+   },
+   {
+    "start": 19.44,
+    "end": 21.12,
+    "text": "Add Per Object Motion Blur."
+   },
+   {
+    "start": 21.12,
+    "end": 22.48,
+    "text": "Add HDR Bloom."
+   },
+   {
+    "start": 22.48,
+    "end": 23.92,
+    "text": "Add Aces Tone Mapping."
+   },
+   {
+    "start": 23.92,
+    "end": 25.36,
+    "text": "Now if you want even more keywords"
+   },
+   {
+    "start": 25.36,
+    "end": 27.48,
+    "text": "in the prompt to use them to their full potential,"
+   },
+   {
+    "start": 27.48,
+    "end": 29.2,
+    "text": "just check the description below."
+   }
+  ],
+  "transcribed_at": "2026-12-29T17:40:25.086467+00:00"
+ },
+ "DhfvJwYNIdF": {
+  "url": "https://www.instagram.com/p/DhfvJwYNIdF/",
+  "owner": "michaelpkocher",
+  "group": "Face + screen explainers",
+  "views": 11148,
+  "score": 2.23,
+  "duration": 39,
+  "hook_spoken": "This is a Claude agentic OS. Let me show you how it works so that you can have something",
+  "hook_onscreen": "<o* / \u00b0 $3 / ast / wags / Pee / IE i / See / '\u2018<~ / oe) / witty / oe? / 20 aN / hie / Cat / Pry ee / Pia / ee, / Boel, / Seine / This isa",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "<o* / \u00b0 $3 / ast / wags / Pee / IE i / See / '\u2018<~ / oe) / witty / oe? / 20 aN / hie / Cat / Pry ee / Pia / ee, / Boel, / Seine / This isa"
+   },
+   {
+    "t": 1.0,
+    "text": "\u20ac Agentic OS / e@ LIVE / Bais / soe / a 3 / . ie / LRA / Ro Foe / ete / eae ks / \u201cet / Claude / Claude agentic OS / \\\\,"
+   },
+   {
+    "t": 2.0,
+    "text": "%\u20ac Agentic OS / e@ LIVE / PIPELINE / THIS WEEK / \u00a9 Call Acme / $84,000 / \u2014\u2014 | / \u00a9 Send quote / O Review budget / INVOICES / 3 overdue / Claude / 5 meetings / \u2018SD Pipeline brief / Invoice check / (Bil Weekly plan / Claude agentic OS / = pw,"
+   },
+   {
+    "t": 3.5,
+    "text": "Ine / so that you can"
+   }
+  ],
+  "transcript": "This is a Claude agentic OS. Let me show you how it works so that you can have something like this for your own company. It's one screen sitting on top of Claude, your pipeline, every department numbers, this week's priorities, and every skill your team already uses, but one click away. But the real power comes from something called a skill backbone. A fancy screen does absolutely nothing on its own. You need something under the hood that actually does the work. Take every task that your team does daily or weekly and turn each one into a skill. Then turn those skills into automations. What shows up on the screen is just their output. Come at Backbone and I'll send you the weekly tasks that make the best first skills.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.16,
+    "text": "This is a Claude agentic OS."
+   },
+   {
+    "start": 2.16,
+    "end": 4.34,
+    "text": "Let me show you how it works so that you can have something"
+   },
+   {
+    "start": 4.34,
+    "end": 5.68,
+    "text": "like this for your own company."
+   },
+   {
+    "start": 5.68,
+    "end": 8.48,
+    "text": "It's one screen sitting on top of Claude,"
+   },
+   {
+    "start": 8.48,
+    "end": 10.5,
+    "text": "your pipeline, every department numbers,"
+   },
+   {
+    "start": 10.5,
+    "end": 13.84,
+    "text": "this week's priorities, and every skill your team already uses,"
+   },
+   {
+    "start": 13.84,
+    "end": 15.0,
+    "text": "but one click away."
+   },
+   {
+    "start": 15.0,
+    "end": 17.5,
+    "text": "But the real power comes from something called"
+   },
+   {
+    "start": 17.5,
+    "end": 18.84,
+    "text": "a skill backbone."
+   },
+   {
+    "start": 18.84,
+    "end": 22.06,
+    "text": "A fancy screen does absolutely nothing on its own."
+   },
+   {
+    "start": 22.06,
+    "end": 23.88,
+    "text": "You need something under the hood"
+   },
+   {
+    "start": 23.88,
+    "end": 25.12,
+    "text": "that actually does the work."
+   },
+   {
+    "start": 25.12,
+    "end": 28.06,
+    "text": "Take every task that your team does daily or weekly"
+   },
+   {
+    "start": 28.06,
+    "end": 29.92,
+    "text": "and turn each one into a skill."
+   },
+   {
+    "start": 30.0,
+    "end": 32.76,
+    "text": "Then turn those skills into automations."
+   },
+   {
+    "start": 32.76,
+    "end": 35.24,
+    "text": "What shows up on the screen is just their output."
+   },
+   {
+    "start": 35.24,
+    "end": 37.48,
+    "text": "Come at Backbone and I'll send you the weekly tasks"
+   },
+   {
+    "start": 37.48,
+    "end": 39.28,
+    "text": "that make the best first skills."
+   }
+  ],
+  "transcribed_at": "2026-12-29T17:40:25.086467+00:00"
+ },
+ "Dhfo-3ehbVu": {
+  "url": "https://www.instagram.com/p/Dhfo-3ehbVu/",
+  "owner": "jayantcreates.ai",
+  "group": "Claude content creators",
+  "views": 6632,
+  "score": 2.08,
+  "duration": 34,
+  "hook_spoken": "Claude just made the impossible possible. Wait, I'll show you.",
+  "hook_onscreen": "e-- / = = / aos / Claude just made}the / IMPOSSIBLE",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "e-- / = = / aos / Claude just made}the / IMPOSSIBLE"
+   },
+   {
+    "t": 1.0,
+    "text": "Edit profile / Reels / CONNECTED To / CONNECTOR / Claude just made the / mes / possible / Te me es ane / . |"
+   },
+   {
+    "t": 2.0,
+    "text": "e--- / Ra= / Claude just,;made)jthe / _ i"
+   },
+   {
+    "t": 3.5,
+    "text": "i ee: mam / Open Claude"
+   }
+  ],
+  "transcript": "Claude just made the impossible possible. Wait, I'll show you. Open Claude, go to Customize, then Connectors. Click at Custom Connector, name it Auto, and paste this link. Click Connect, then Allow. Sign in to Auto, choose Instagram, and click Allow. That's it. Your Instagram is connected to Claude. Now copy this mega-prompt and paste it into Claude. Check it says Connected to Auto. Then it goes through your whole profile on its own, finds what's working in your niche, and starts making your reels. The hook, the script, the motion graphics, the 3D animations, the voiceover, and the music. A full week of reels made in your brand, ready to post. You can even post them for you every single day. If you want the mega-prompt, comment reels, and I'll send it to your DMs.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.0,
+    "text": "Claude just made the impossible possible."
+   },
+   {
+    "start": 2.0,
+    "end": 3.0,
+    "text": "Wait, I'll show you."
+   },
+   {
+    "start": 3.0,
+    "end": 5.0,
+    "text": "Open Claude, go to Customize, then Connectors."
+   },
+   {
+    "start": 5.0,
+    "end": 8.0,
+    "text": "Click at Custom Connector, name it Auto, and paste this link."
+   },
+   {
+    "start": 8.0,
+    "end": 9.0,
+    "text": "Click Connect, then Allow."
+   },
+   {
+    "start": 9.0,
+    "end": 11.0,
+    "text": "Sign in to Auto, choose Instagram, and click Allow."
+   },
+   {
+    "start": 11.0,
+    "end": 12.0,
+    "text": "That's it."
+   },
+   {
+    "start": 12.0,
+    "end": 13.0,
+    "text": "Your Instagram is connected to Claude."
+   },
+   {
+    "start": 13.0,
+    "end": 15.0,
+    "text": "Now copy this mega-prompt and paste it into Claude."
+   },
+   {
+    "start": 15.0,
+    "end": 17.0,
+    "text": "Check it says Connected to Auto."
+   },
+   {
+    "start": 17.0,
+    "end": 19.0,
+    "text": "Then it goes through your whole profile on its own,"
+   },
+   {
+    "start": 19.0,
+    "end": 21.0,
+    "text": "finds what's working in your niche, and starts making your reels."
+   },
+   {
+    "start": 21.0,
+    "end": 25.0,
+    "text": "The hook, the script, the motion graphics, the 3D animations,"
+   },
+   {
+    "start": 25.0,
+    "end": 26.0,
+    "text": "the voiceover, and the music."
+   },
+   {
+    "start": 26.0,
+    "end": 29.0,
+    "text": "A full week of reels made in your brand, ready to post."
+   },
+   {
+    "start": 29.0,
+    "end": 30.0,
+    "text": "You can even post them for you every single day."
+   },
+   {
+    "start": 30.0,
+    "end": 33.0,
+    "text": "If you want the mega-prompt, comment reels, and I'll send it to your DMs."
+   }
+  ],
+  "transcribed_at": "2026-12-29T17:40:25.086467+00:00"
+ },
+ "Dhb6F9xzJ5H": {
+  "url": "https://www.instagram.com/p/Dhb6F9xzJ5H/",
+  "owner": "chase.h.ai",
+  "group": "Face + screen explainers",
+  "views": 18259,
+  "score": 2.06,
+  "duration": 30,
+  "hook_spoken": "If your Claude games look like this, instead of this, you are missing a few keywords.",
+  "hook_onscreen": "IF. YOUR CLAUDE GAMES / LOOK LIKE THIS / ~ Le",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "IF. YOUR CLAUDE GAMES / LOOK LIKE THIS / ~ Le"
+   },
+   {
+    "t": 1.0,
+    "text": "IF YOUR CLAUDE GAMES / EOOK LIKE THIS / = ud)"
+   },
+   {
+    "t": 2.0,
+    "text": "\u2014S= == / NSTEADORee / ULES / = oe / \u201cMi / TZ: / J, 24&"
+   },
+   {
+    "t": 3.5,
+    "text": "Niece, i = / \u2014_\u2014\u2014 / ae \u2014 / oY OU-RE-MISSINGE / A FEW, KEVWORDSS / Y eee / (ET,"
+   }
+  ],
+  "transcript": "If your Claude games look like this, instead of this, you are missing a few keywords. So here's a few you can use in your next prompt that will solve this problem. Add hard surface modeling, add clear coat paint, add interior mapping, add emissive materials, add HDR bloom, add planar reflections, add ripple normal maps, add GPU particles, add volumetric fog, add an anamorphic lens flare, add per object motion blur. Now, if you want even more keywords and the prompt to use them to their full potential, just check the description below.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.68,
+    "text": "If your Claude games look like this, instead of this, you are missing a few keywords."
+   },
+   {
+    "start": 4.72,
+    "end": 8.04,
+    "text": "So here's a few you can use in your next prompt that will solve this problem."
+   },
+   {
+    "start": 8.16,
+    "end": 12.8,
+    "text": "Add hard surface modeling, add clear coat paint, add interior mapping, add"
+   },
+   {
+    "start": 12.8,
+    "end": 18.08,
+    "text": "emissive materials, add HDR bloom, add planar reflections, add ripple normal"
+   },
+   {
+    "start": 18.08,
+    "end": 23.16,
+    "text": "maps, add GPU particles, add volumetric fog, add an anamorphic lens flare,"
+   },
+   {
+    "start": 23.24,
+    "end": 24.92,
+    "text": "add per object motion blur."
+   },
+   {
+    "start": 25.0,
+    "end": 27.86,
+    "text": "Now, if you want even more keywords and the prompt to use them to their full"
+   },
+   {
+    "start": 27.86,
+    "end": 29.98,
+    "text": "potential, just check the description below."
+   }
+  ],
+  "transcribed_at": "2026-12-29T17:40:25.086467+00:00"
+ },
+ "Dhgj8SeIxZq": {
+  "url": "https://www.instagram.com/p/Dhgj8SeIxZq/",
+  "owner": "build.with.alan",
+  "group": "Face + screen explainers",
+  "views": 4268,
+  "score": 2.05,
+  "duration": 55,
+  "hook_spoken": "Claude just changed the game for Architects, you can now take a photo of any floor plan,",
+  "hook_onscreen": "peor? ) / owe / arr N / ov? / past / ott / Plan / Any Floor / to a 3D House Tour / Fal / \u201c\u2014 4 / 14%",
+  "onscreen": [
+   {
+    "t": 0.3,
+    "text": "peor? ) / owe / arr N / ov? / past / ott / Plan / Any Floor / to a 3D House Tour / Fal / \u201c\u2014 4 / 14%"
+   },
+   {
+    "t": 1.0,
+    "text": ". 3 / realy / Aye \u00a9 / Som / o-0% / wn * / % \\ / Any Floor Plan / to a 3D House Tour / aif"
+   },
+   {
+    "t": 2.0,
+    "text": "= \u2014 / BS \\ yt / wears / \u2018Any Floor Plan / = toa3D House Tour . / <., / ar al / \u201c32 / architects"
+   },
+   {
+    "t": 3.5,
+    "text": "| Tyas / Paes / x , / y \u2019 / \\ee / ont / G@* / eons? / any / ea = / rane / ORK"
+   }
+  ],
+  "transcript": "Claude just changed the game for Architects, you can now take a photo of any floor plan, even a rough sketch of a napkin, and turn it into a photo-realistic 3D house walkthrough video. And here's how you do it. First head over to Claude and upload the image of your floor plan. Then type turn this floor plan into an interactive 3D house that I can walk through with furniture in every room. Claude will then generate a basic 3D visualization directly inside the chat, allowing you to explore room by room. But here's where it gets really interesting. If you connect to BuzzyMCP inside of Claude and ask Buzzy to turn your recording into photo-realistic cinematic house tour while keeping the same layout and camera movement, and just look at these results. A professional 3D house tour like this could cost over a thousand to produce, but I created this one using AI and a simple floor plan. If you want the full step-by-step guide on how to do this, just come to the word house and I'll send it straight over to you.",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.32,
+    "text": "Claude just changed the game for Architects, you can now take a photo of any floor plan,"
+   },
+   {
+    "start": 4.32,
+    "end": 9.52,
+    "text": "even a rough sketch of a napkin, and turn it into a photo-realistic 3D house walkthrough video."
+   },
+   {
+    "start": 9.52,
+    "end": 14.88,
+    "text": "And here's how you do it. First head over to Claude and upload the image of your floor plan."
+   },
+   {
+    "start": 14.88,
+    "end": 19.36,
+    "text": "Then type turn this floor plan into an interactive 3D house that I can walk through"
+   },
+   {
+    "start": 19.36,
+    "end": 24.4,
+    "text": "with furniture in every room. Claude will then generate a basic 3D visualization directly"
+   },
+   {
+    "start": 24.4,
+    "end": 29.92,
+    "text": "inside the chat, allowing you to explore room by room. But here's where it gets really interesting."
+   },
+   {
+    "start": 29.92,
+    "end": 35.76,
+    "text": "If you connect to BuzzyMCP inside of Claude and ask Buzzy to turn your recording into photo-realistic"
+   },
+   {
+    "start": 35.76,
+    "end": 41.36,
+    "text": "cinematic house tour while keeping the same layout and camera movement, and just look at these results."
+   },
+   {
+    "start": 41.36,
+    "end": 45.52,
+    "text": "A professional 3D house tour like this could cost over a thousand to produce,"
+   },
+   {
+    "start": 45.52,
+    "end": 51.28,
+    "text": "but I created this one using AI and a simple floor plan. If you want the full step-by-step guide"
+   },
+   {
+    "start": 51.28,
+    "end": 55.2,
+    "text": "on how to do this, just come to the word house and I'll send it straight over to you."
+   }
+  ],
+  "transcribed_at": "2026-12-29T17:40:25.086467+00:00"
  }
 }
